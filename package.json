@@ -40,7 +40,7 @@
     "wrangler": "^4.155.0"
   },
   "dependencies": {
-    "@cfworker/json-schema": "^4.1.1",
+    "@cfworker/json-schema": "^4.1.6",
     "@codexpass/tokens": "file:vendor/codexpass-tokens-0.3.0-8aacb9d6e3c4.tgz"
   }
 }
