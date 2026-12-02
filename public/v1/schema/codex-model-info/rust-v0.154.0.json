@@ -179,6 +179,10 @@
             "type": "string"
           },
           "description": "standard | daybreak_blue | daybreak_red are known; unknown strings are dropped. A missing `cyber` or a non-string item rejects the whole response."
+        },
+        "daybreak_availability": {
+          "type": "string",
+          "description": "0.172+: server-resolved Daybreak availability for this caller and model. available | enrollment_required | unavailable_for_model | default are known; any other string parses as default (serde other), so unknown values never reject. Missing defaults to default; older clients ignore the key."
         }
       }
     },
@@ -467,10 +471,22 @@
                 "object",
                 "null"
               ],
-              "description": "0.163+: per-function description prefixes for the `functions` namespace, keyed by unqualified name. The 256-byte budget is checked when a turn builds its tools (an over-budget turn fails with an invalid-request error); it does not reject the response, so it is not encoded here.",
+              "description": "0.163+: per-function description prefixes for the `functions` namespace, keyed by unqualified name. The byte budget (256 until 0.172, description_prefix_budget_bytes with a 512 default from 0.173) is checked when a turn builds its tools (an over-budget turn fails with an invalid-request error); it does not reject the response, so it is not encoded here.",
               "additionalProperties": {
                 "type": "string"
               }
+            },
+            "description_prefix_budget_bytes": {
+              "anyOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              ],
+              "description": "0.173+: maximum total UTF-8 bytes of trimmed prefix values in this model's catalog entry, shared by function and indirect prefixes; defaults to 512. A negative value rejects the response (usize); older clients ignore the key."
             },
             "indirect_description_prefixes": {
               "type": [
@@ -484,6 +500,16 @@
                     "object",
                     "null"
                   ],
+                  "additionalProperties": {
+                    "type": "string"
+                  }
+                },
+                "builtin_tool_namespaces": {
+                  "type": [
+                    "object",
+                    "null"
+                  ],
+                  "description": "0.173+: prefixes keyed by exact rendered namespaces of registered built-in tools, added once to the namespace header. Older clients ignore the key.",
                   "additionalProperties": {
                     "type": "string"
                   }
@@ -1108,6 +1134,18 @@
             "text",
             "text_and_image"
           ]
+        },
+        "web_search_provider": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "standalone",
+            "search_mcp",
+            null
+          ],
+          "description": "Decoded by 0.168–0.172 (provider preference selected by the resolved catalog entry; no serde other, so an unknown string rejects the whole response there). Removed from the struct in 0.173 and ignored as an unknown key from then on."
         },
         "truncation_policy": {
           "$ref": "#/$defs/TruncationPolicyConfig"
