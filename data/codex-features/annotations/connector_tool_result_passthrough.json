@@ -1,0 +1,9 @@
+{
+  "key": "connector_tool_result_passthrough",
+  "i18n": {
+    "zh": {
+      "title": "连接器结果透传",
+      "summary": "记录已执行的工具调用，并把符合条件的连接器结果附加到其元数据中。"
+    }
+  }
+}

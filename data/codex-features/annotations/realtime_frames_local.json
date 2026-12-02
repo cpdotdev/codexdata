@@ -1,0 +1,10 @@
+{
+  "key": "realtime_frames_local",
+  "i18n": {
+    "zh": {
+      "title": "本地实时帧",
+      "summary": "将分页的本地会话纳入规范的实时帧历史。",
+      "note": "源码未说明实时帧（realtime frame）的具体用途，含义未确认。"
+    }
+  }
+}
