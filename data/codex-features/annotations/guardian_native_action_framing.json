@@ -1,0 +1,9 @@
+{
+  "key": "guardian_native_action_framing",
+  "i18n": {
+    "zh": {
+      "title": "原生审查框定",
+      "summary": "协作新版的原生审查自动框定待执行的调用。"
+    }
+  }
+}

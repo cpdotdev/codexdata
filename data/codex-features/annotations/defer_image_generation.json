@@ -1,0 +1,9 @@
+{
+  "key": "defer_image_generation",
+  "i18n": {
+    "zh": {
+      "title": "按需加载生图",
+      "summary": "代码模式中按需加载图像生成工具定义。"
+    }
+  }
+}

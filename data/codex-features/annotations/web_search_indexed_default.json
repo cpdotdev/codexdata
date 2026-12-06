@@ -1,0 +1,9 @@
+{
+  "key": "web_search_indexed_default",
+  "i18n": {
+    "zh": {
+      "title": "默认索引搜索",
+      "summary": "在隐式缓存的默认方式可升级时，优先使用索引搜索。"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "key": "code_mode_all_tools_schema",
+  "i18n": {
+    "zh": {
+      "title": "工具独立签名",
+      "summary": "在 ALL_TOOLS 中为每个工具提供独立的 TypeScript 签名。"
+    }
+  }
+}
