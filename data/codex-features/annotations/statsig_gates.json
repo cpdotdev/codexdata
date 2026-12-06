@@ -1,0 +1,10 @@
+{
+  "key": "statsig_gates",
+  "i18n": {
+    "zh": {
+      "title": "Statsig 开关",
+      "summary": "为当前客户端获取 Statsig 的开关决策。",
+      "note": "Statsig 为功能开关服务名；源码未说明具体用途。"
+    }
+  }
+}

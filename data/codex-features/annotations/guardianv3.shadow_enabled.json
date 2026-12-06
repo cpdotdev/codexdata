@@ -1,0 +1,9 @@
+{
+  "key": "guardianv3.shadow_enabled",
+  "i18n": {
+    "zh": {
+      "title": "Guardian V3 影子",
+      "summary": "在现有自动审查器旁并行观测 Guardian V3。"
+    }
+  }
+}

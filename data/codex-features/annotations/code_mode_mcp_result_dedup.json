@@ -1,0 +1,9 @@
+{
+  "key": "code_mode_mcp_result_dedup",
+  "i18n": {
+    "zh": {
+      "title": "MCP 结果去重",
+      "summary": "代码模式输出原始结果时，省略重复的 MCP 文本回退内容。"
+    }
+  }
+}

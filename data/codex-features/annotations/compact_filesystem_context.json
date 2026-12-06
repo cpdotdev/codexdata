@@ -1,0 +1,9 @@
+{
+  "key": "compact_filesystem_context",
+  "i18n": {
+    "zh": {
+      "title": "精简权限描述",
+      "summary": "描述一致的工作区写入权限时，不再重复路径或嵌套 XML。"
+    }
+  }
+}
