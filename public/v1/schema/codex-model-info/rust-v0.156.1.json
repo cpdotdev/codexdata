@@ -592,6 +592,17 @@
                     }
                   ]
                 },
+                "stop_agent": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "$ref": "#/$defs/ToolMessage"
+                    }
+                  ],
+                  "description": "0.174+; older clients ignore the key."
+                },
                 "list_agents": {
                   "anyOf": [
                     {
@@ -810,6 +821,10 @@
             "null"
           ],
           "properties": {
+            "initial": {
+              "$ref": "#/$defs/NullableString",
+              "description": "0.174+: optional guidance for Default before the first Plan turn; older clients ignore the key."
+            },
             "default": {
               "$ref": "#/$defs/NullableString"
             },
