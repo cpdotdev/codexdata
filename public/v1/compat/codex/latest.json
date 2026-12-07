@@ -3,7 +3,7 @@
   "dataset": "codex-compat",
   "codex": {
     "latestStable": "0.174.0",
-    "latestAlpha": "0.176.0-alpha.3",
+    "latestAlpha": "0.176.0-alpha.31",
     "maxProbedStable": "0.174.0"
   },
   "keys": [
@@ -1987,6 +1987,17 @@
       "regressions": [],
       "deprecations": [],
       "releaseNotesUrl": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.3"
+    },
+    {
+      "version": "0.176.0-alpha.31",
+      "channel": "alpha",
+      "publishedAt": "2026-12-07T07:06:03Z",
+      "probedAt": "2026-12-07T07:57:51.500Z",
+      "platform": "linux-x64",
+      "configLoad": "ok",
+      "regressions": [],
+      "deprecations": [],
+      "releaseNotesUrl": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.31"
     }
   ]
 }
