@@ -1,6 +1,6 @@
 {
   "schema": "codex-model-info.schema.json",
-  "latest": "rust-v0.175.0",
+  "latest": "rust-v0.177.0",
   "verified_tags": [
     "rust-v0.148.0",
     "rust-v0.149.0",
@@ -41,11 +41,14 @@
     "rust-v0.172.0",
     "rust-v0.173.0",
     "rust-v0.174.0",
-    "rust-v0.175.0"
+    "rust-v0.175.0",
+    "rust-v0.176.0",
+    "rust-v0.177.0"
   ],
   "source_files": [
     "codex-rs/protocol/src/openai_models.rs",
     "codex-rs/protocol/src/openai_models/access_programs.rs",
+    "codex-rs/protocol/src/openai_models/catalog_selection.rs",
     "codex-rs/protocol/src/openai_models/incremental_tools.rs",
     "codex-rs/protocol/src/openai_models/memento_v2.rs",
     "codex-rs/protocol/src/openai_models/plugins.rs",
