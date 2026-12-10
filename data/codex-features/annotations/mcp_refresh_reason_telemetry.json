@@ -1,0 +1,9 @@
+{
+  "key": "mcp_refresh_reason_telemetry",
+  "i18n": {
+    "zh": {
+      "title": "MCP 刷新原因记录",
+      "summary": "记录 MCP 运行时成功刷新时所处理的触发原因。"
+    }
+  }
+}

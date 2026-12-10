@@ -437,6 +437,17 @@
                 }
               ]
             },
+            "send_message_to_user_async": {
+              "anyOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "$ref": "#/$defs/ToolMessage"
+                }
+              ],
+              "description": "0.175+: freeform async messages (send_message_to_user_async); the legacy send_user_message_async key still configures request_user_input_async. Older clients ignore the key."
+            },
             "multi_agent": {
               "type": ["object", "null"],
               "description": "0.156+: Multi-Agent V2 tool messages (the channel tools create_channel … post are 0.158+).",
@@ -1079,6 +1090,10 @@
         "multi_agent_tools_in_code_mode": {
           "type": ["boolean", "null"],
           "description": "0.171+; whether native multi-agent tools follow the model's tool mode instead of staying direct-only. Absent/null preserves the runtime's multi_agent_v2.non_code_mode_only setting. Older clients ignore the key."
+        },
+        "code_mode_all_tools_schema": {
+          "type": ["boolean", "null"],
+          "description": "0.175+; selects structured ALL_TOOLS entries in code mode. Absent/null preserves the runtime feature setting. Older clients ignore the key."
         }
       },
       "allOf": [
