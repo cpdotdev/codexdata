@@ -6,10 +6,10 @@
   ],
   "counts": {
     "total": 237,
-    "annotated": 234,
+    "annotated": 237,
     "locales": {
       "en": 1,
-      "zh": 234
+      "zh": 237
     }
   },
   "flags": [
@@ -3535,7 +3535,14 @@
           }
         ]
       },
-      "annotation": null
+      "annotation": {
+        "i18n": {
+          "zh": {
+            "title": "MCP 刷新原因记录",
+            "summary": "记录 MCP 运行时成功刷新时所处理的触发原因。"
+          }
+        }
+      }
     },
     {
       "key": "mcp_shared_repl_cwd",
@@ -4090,7 +4097,14 @@
           }
         ]
       },
-      "annotation": null
+      "annotation": {
+        "i18n": {
+          "zh": {
+            "title": "宠物",
+            "summary": "允许客户端提供宠物功能；本身不会选择或显示宠物。"
+          }
+        }
+      }
     },
     {
       "key": "pets_creation",
@@ -4110,7 +4124,14 @@
           }
         ]
       },
-      "annotation": null
+      "annotation": {
+        "i18n": {
+          "zh": {
+            "title": "自定义宠物",
+            "summary": "允许创建自定义宠物；客户端还需确认宠物功能已启用。"
+          }
+        }
+      }
     },
     {
       "key": "plugin_discovery_prefetch",
