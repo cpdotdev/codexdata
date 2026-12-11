@@ -1,0 +1,9 @@
+{
+  "key": "hide_model_catalog_in_context",
+  "i18n": {
+    "zh": {
+      "title": "隐藏上下文中的模型目录",
+      "summary": "启用 model_catalog_in_context 时省略生成模型列表。"
+    }
+  }
+}

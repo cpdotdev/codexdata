@@ -1,0 +1,9 @@
+{
+  "key": "omit_tool_namespace_descriptions",
+  "i18n": {
+    "zh": {
+      "title": "省略工具命名空间描述",
+      "summary": "在延迟工具提示中仅列出命名空间名称。"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "key": "config_tools",
+  "i18n": {
+    "zh": {
+      "title": "配置工具",
+      "summary": "允许根 Agent 检查并提议修改实时设置。"
+    }
+  }
+}

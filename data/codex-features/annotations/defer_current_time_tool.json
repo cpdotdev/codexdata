@@ -1,0 +1,9 @@
+{
+  "key": "defer_current_time_tool",
+  "i18n": {
+    "zh": {
+      "title": "延迟当前时间工具",
+      "summary": "在代码模式中按需发现当前时间工具。"
+    }
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schema": "codex-model-info",
   "latest": {
-    "tag": "rust-v0.175.0",
+    "tag": "rust-v0.177.0",
     "url": "https://data.cp.dev/v1/schema/codex-model-info/latest.json"
   },
   "verified_tags": [
@@ -164,11 +164,20 @@
     {
       "tag": "rust-v0.175.0",
       "url": "https://data.cp.dev/v1/schema/codex-model-info/rust-v0.175.0.json"
+    },
+    {
+      "tag": "rust-v0.176.0",
+      "url": "https://data.cp.dev/v1/schema/codex-model-info/rust-v0.176.0.json"
+    },
+    {
+      "tag": "rust-v0.177.0",
+      "url": "https://data.cp.dev/v1/schema/codex-model-info/rust-v0.177.0.json"
     }
   ],
   "source_files": [
     "codex-rs/protocol/src/openai_models.rs",
     "codex-rs/protocol/src/openai_models/access_programs.rs",
+    "codex-rs/protocol/src/openai_models/catalog_selection.rs",
     "codex-rs/protocol/src/openai_models/incremental_tools.rs",
     "codex-rs/protocol/src/openai_models/memento_v2.rs",
     "codex-rs/protocol/src/openai_models/plugins.rs",

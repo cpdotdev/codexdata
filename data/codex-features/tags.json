@@ -1,7 +1,7 @@
 {
   "registry": "registry.json",
   "annotations": "annotations/",
-  "latest": "rust-v0.175.0",
+  "latest": "rust-v0.177.0",
   "verified_tags": [
     "rust-v0.148.0",
     "rust-v0.149.0",
@@ -42,7 +42,9 @@
     "rust-v0.172.0",
     "rust-v0.173.0",
     "rust-v0.174.0",
-    "rust-v0.175.0"
+    "rust-v0.175.0",
+    "rust-v0.176.0",
+    "rust-v0.177.0"
   ],
   "snapshot_aliases": {
     "rust-v0.153.1": "rust-v0.153.4",
