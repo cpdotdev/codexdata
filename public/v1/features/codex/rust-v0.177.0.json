@@ -6,10 +6,10 @@
   ],
   "counts": {
     "total": 249,
-    "annotated": 237,
+    "annotated": 249,
     "locales": {
       "en": 1,
-      "zh": 237
+      "zh": 249
     }
   },
   "flags": [
@@ -1090,7 +1090,14 @@
           }
         ]
       },
-      "annotation": null
+      "annotation": {
+        "i18n": {
+          "zh": {
+            "title": "代码模式 Schema 组合",
+            "summary": "在代码模式渲染组合 Schema 时保留兄弟约束。"
+          }
+        }
+      }
     },
     {
       "key": "code_mode_tool_description_first",
@@ -1343,7 +1350,14 @@
           }
         ]
       },
-      "annotation": null
+      "annotation": {
+        "i18n": {
+          "zh": {
+            "title": "压缩技能路径",
+            "summary": "对具有可预测相对路径的宿主技能，仅显示根别名。"
+          }
+        }
+      }
     },
     {
       "key": "computer_use",
@@ -1422,7 +1436,14 @@
           }
         ]
       },
-      "annotation": null
+      "annotation": {
+        "i18n": {
+          "zh": {
+            "title": "配置工具",
+            "summary": "允许根 Agent 检查并提议修改实时设置。"
+          }
+        }
+      }
     },
     {
       "key": "connector_tool_result_passthrough",
@@ -1751,7 +1772,14 @@
           }
         ]
       },
-      "annotation": null
+      "annotation": {
+        "i18n": {
+          "zh": {
+            "title": "延迟异步用户消息工具",
+            "summary": "在原生工具搜索可用时，延迟加载异步用户消息工具。"
+          }
+        }
+      }
     },
     {
       "key": "defer_current_time_tool",
@@ -1771,7 +1799,14 @@
           }
         ]
       },
-      "annotation": null
+      "annotation": {
+        "i18n": {
+          "zh": {
+            "title": "延迟当前时间工具",
+            "summary": "在代码模式中按需发现当前时间工具。"
+          }
+        }
+      }
     },
     {
       "key": "defer_environment_context",
@@ -1791,7 +1826,14 @@
           }
         ]
       },
-      "annotation": null
+      "annotation": {
+        "i18n": {
+          "zh": {
+            "title": "延迟环境上下文",
+            "summary": "将环境 ID 保留在提示中，并通过 info 工具按需展示详情。"
+          }
+        }
+      }
     },
     {
       "key": "defer_goal_tools",
@@ -1811,7 +1853,14 @@
           }
         ]
       },
-      "annotation": null
+      "annotation": {
+        "i18n": {
+          "zh": {
+            "title": "延迟目标工具",
+            "summary": "在工具搜索可用时按需加载原生目标工具定义。"
+          }
+        }
+      }
     },
     {
       "key": "defer_image_generation",
@@ -2406,7 +2455,14 @@
           }
         ]
       },
-      "annotation": null
+      "annotation": {
+        "i18n": {
+          "zh": {
+            "title": "Guardian 音频转录",
+            "summary": "从本地录音中采集语音，用于自动审批审核。"
+          }
+        }
+      }
     },
     {
       "key": "guardian_conversation_history_tools",
@@ -2930,7 +2986,14 @@
           }
         ]
       },
-      "annotation": null
+      "annotation": {
+        "i18n": {
+          "zh": {
+            "title": "隐藏上下文中的模型目录",
+            "summary": "启用 model_catalog_in_context 时省略生成模型列表。"
+          }
+        }
+      }
     },
     {
       "key": "hooks",
@@ -3891,7 +3954,14 @@
           }
         ]
       },
-      "annotation": null
+      "annotation": {
+        "i18n": {
+          "zh": {
+            "title": "模型目录查询",
+            "summary": "通过 list_agent_models 暴露当前可用的生成模型选项。"
+          }
+        }
+      }
     },
     {
       "key": "multi_agent",
@@ -4222,7 +4292,14 @@
           }
         ]
       },
-      "annotation": null
+      "annotation": {
+        "i18n": {
+          "zh": {
+            "title": "省略工具命名空间描述",
+            "summary": "在延迟工具提示中仅列出命名空间名称。"
+          }
+        }
+      }
     },
     {
       "key": "output_token_replay",
@@ -6190,7 +6267,14 @@
           }
         ]
       },
-      "annotation": null
+      "annotation": {
+        "i18n": {
+          "zh": {
+            "title": "TUI Dots 对话",
+            "summary": "在终端界面中启用 Dot 对话功能。"
+          }
+        }
+      }
     },
     {
       "key": "tui_extensions_statusline",

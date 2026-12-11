@@ -1,0 +1,9 @@
+{
+  "key": "guardian_audio_transcription",
+  "i18n": {
+    "zh": {
+      "title": "Guardian 音频转录",
+      "summary": "从本地录音中采集语音，用于自动审批审核。"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "key": "tui_dots",
+  "i18n": {
+    "zh": {
+      "title": "TUI Dots 对话",
+      "summary": "在终端界面中启用 Dot 对话功能。"
+    }
+  }
+}

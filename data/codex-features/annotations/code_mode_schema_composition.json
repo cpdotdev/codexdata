@@ -1,0 +1,9 @@
+{
+  "key": "code_mode_schema_composition",
+  "i18n": {
+    "zh": {
+      "title": "代码模式 Schema 组合",
+      "summary": "在代码模式渲染组合 Schema 时保留兄弟约束。"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "key": "compress_skill_paths",
+  "i18n": {
+    "zh": {
+      "title": "压缩技能路径",
+      "summary": "对具有可预测相对路径的宿主技能，仅显示根别名。"
+    }
+  }
+}

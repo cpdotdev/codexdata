@@ -1,0 +1,9 @@
+{
+  "key": "model_catalog_lookup",
+  "i18n": {
+    "zh": {
+      "title": "模型目录查询",
+      "summary": "通过 list_agent_models 暴露当前可用的生成模型选项。"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "key": "defer_async_user_messaging",
+  "i18n": {
+    "zh": {
+      "title": "延迟异步用户消息工具",
+      "summary": "在原生工具搜索可用时，延迟加载异步用户消息工具。"
+    }
+  }
+}
