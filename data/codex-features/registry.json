@@ -48876,7 +48876,7 @@
   "history": {
     "agent_message_board": {
       "first_seen": "rust-v0.156.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.156.0",
@@ -48886,7 +48886,7 @@
     },
     "agent_message_board_mcp": {
       "first_seen": "rust-v0.168.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.168.0",
@@ -48896,7 +48896,7 @@
     },
     "analytics_plan_history": {
       "first_seen": "rust-v0.156.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.156.0",
@@ -48906,7 +48906,7 @@
     },
     "api_key_cyber_access_programs": {
       "first_seen": "rust-v0.161.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.161.0",
@@ -48916,7 +48916,7 @@
     },
     "api_key_model_discovery": {
       "first_seen": "rust-v0.155.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.155.0",
@@ -48930,7 +48930,7 @@
     },
     "app_server_websocket_compression": {
       "first_seen": "rust-v0.164.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.164.0",
@@ -48940,7 +48940,7 @@
     },
     "apply_patch_freeform": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -48950,7 +48950,7 @@
     },
     "apply_patch_preserve_line_endings": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -48964,7 +48964,7 @@
     },
     "apply_patch_streaming_events": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -48974,7 +48974,7 @@
     },
     "apps": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -48984,7 +48984,7 @@
     },
     "apps_early_resource_discovery": {
       "first_seen": "rust-v0.167.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.167.0",
@@ -48994,7 +48994,7 @@
     },
     "apps_mcp_path_override": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49004,7 +49004,7 @@
     },
     "artifact": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49014,7 +49014,7 @@
     },
     "async_compaction": {
       "first_seen": "rust-v0.163.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.163.0",
@@ -49024,7 +49024,7 @@
     },
     "async_compaction_root_only": {
       "first_seen": "rust-v0.168.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.168.0",
@@ -49034,7 +49034,7 @@
     },
     "auth_elicitation": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49044,7 +49044,7 @@
     },
     "background_paginated_rollout_migration": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49054,7 +49054,7 @@
     },
     "bedrock_setup_wizard": {
       "first_seen": "rust-v0.151.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.151.0",
@@ -49068,7 +49068,7 @@
     },
     "browser_annotation_api": {
       "first_seen": "rust-v0.161.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.161.0",
@@ -49078,7 +49078,7 @@
     },
     "browser_use": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49088,7 +49088,7 @@
     },
     "browser_use_external": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49098,7 +49098,7 @@
     },
     "browser_use_full_cdp_access": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49108,7 +49108,7 @@
     },
     "catalog_apps_instructions": {
       "first_seen": "rust-v0.171.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.171.0",
@@ -49118,7 +49118,7 @@
     },
     "chronicle": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49128,7 +49128,7 @@
     },
     "cli_daybreak": {
       "first_seen": "rust-v0.161.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.161.0",
@@ -49142,7 +49142,7 @@
     },
     "cli_resume_account_check": {
       "first_seen": "rust-v0.168.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.168.0",
@@ -49152,7 +49152,7 @@
     },
     "code_mode": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49162,7 +49162,7 @@
     },
     "code_mode_all_tools_schema": {
       "first_seen": "rust-v0.174.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.174.0",
@@ -49172,7 +49172,7 @@
     },
     "code_mode_buffered_exec": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49182,7 +49182,7 @@
     },
     "code_mode_host": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49192,7 +49192,7 @@
     },
     "code_mode_host_grpc": {
       "first_seen": "rust-v0.163.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.163.0",
@@ -49210,7 +49210,7 @@
     },
     "code_mode_host_output_truncation": {
       "first_seen": "rust-v0.167.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.167.0",
@@ -49224,7 +49224,7 @@
     },
     "code_mode_interrupt": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49238,7 +49238,7 @@
     },
     "code_mode_mcp_result_dedup": {
       "first_seen": "rust-v0.174.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.174.0",
@@ -49248,7 +49248,7 @@
     },
     "code_mode_only": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49258,7 +49258,7 @@
     },
     "code_mode_only_strict_3p_tools": {
       "first_seen": "rust-v0.162.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.162.0",
@@ -49268,7 +49268,7 @@
     },
     "code_mode_prewarm": {
       "first_seen": "rust-v0.151.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.151.0",
@@ -49278,7 +49278,7 @@
     },
     "code_mode_schema_composition": {
       "first_seen": "rust-v0.176.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.176.0",
@@ -49288,7 +49288,7 @@
     },
     "code_mode_tool_description_first": {
       "first_seen": "rust-v0.163.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.163.0",
@@ -49302,7 +49302,7 @@
     },
     "code_mode_tool_search": {
       "first_seen": "rust-v0.162.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.162.0",
@@ -49312,7 +49312,7 @@
     },
     "codex_apps_mcp_2026_07_28": {
       "first_seen": "rust-v0.155.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.155.0",
@@ -49322,7 +49322,7 @@
     },
     "codex_git_commit": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49332,7 +49332,7 @@
     },
     "collaboration_modes": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49342,7 +49342,7 @@
     },
     "command_sessions_world_state": {
       "first_seen": "rust-v0.168.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.168.0",
@@ -49360,7 +49360,7 @@
     },
     "compact_filesystem_context": {
       "first_seen": "rust-v0.174.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.174.0",
@@ -49370,7 +49370,7 @@
     },
     "compaction_image_budget": {
       "first_seen": "rust-v0.150.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.150.0",
@@ -49384,7 +49384,7 @@
     },
     "compress_skill_paths": {
       "first_seen": "rust-v0.176.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.176.0",
@@ -49394,7 +49394,7 @@
     },
     "computer_use": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49404,7 +49404,7 @@
     },
     "concurrent_reasoning_summaries": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49418,7 +49418,7 @@
     },
     "config_tools": {
       "first_seen": "rust-v0.176.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.176.0",
@@ -49428,7 +49428,7 @@
     },
     "connector_tool_result_passthrough": {
       "first_seen": "rust-v0.172.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.172.0",
@@ -49438,7 +49438,7 @@
     },
     "content_item_kinds": {
       "first_seen": "rust-v0.150.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.150.0",
@@ -49452,7 +49452,7 @@
     },
     "context_management": {
       "first_seen": "rust-v0.153.1",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.153.1",
@@ -49462,7 +49462,7 @@
     },
     "credential_masking": {
       "first_seen": "rust-v0.163.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.163.0",
@@ -49472,7 +49472,7 @@
     },
     "critical_path_timing": {
       "first_seen": "rust-v0.166.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.166.0",
@@ -49482,7 +49482,7 @@
     },
     "current_time_reminder": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49492,7 +49492,7 @@
     },
     "cwd_relative_turn_diffs": {
       "first_seen": "rust-v0.149.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.149.0",
@@ -49502,7 +49502,7 @@
     },
     "daemon_auto_start": {
       "first_seen": "rust-v0.156.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.156.0",
@@ -49516,7 +49516,7 @@
     },
     "daemon_updates": {
       "first_seen": "rust-v0.173.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.173.0",
@@ -49526,7 +49526,7 @@
     },
     "daybreak_program_propagation": {
       "first_seen": "rust-v0.169.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.169.0",
@@ -49536,7 +49536,7 @@
     },
     "default_mode_request_user_input": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49546,7 +49546,7 @@
     },
     "defer_async_user_messaging": {
       "first_seen": "rust-v0.176.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.176.0",
@@ -49556,7 +49556,7 @@
     },
     "defer_current_time_tool": {
       "first_seen": "rust-v0.177.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.177.0",
@@ -49566,7 +49566,7 @@
     },
     "defer_environment_context": {
       "first_seen": "rust-v0.176.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.176.0",
@@ -49576,7 +49576,7 @@
     },
     "defer_goal_tools": {
       "first_seen": "rust-v0.176.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.176.0",
@@ -49586,7 +49586,7 @@
     },
     "defer_image_generation": {
       "first_seen": "rust-v0.174.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.174.0",
@@ -49596,7 +49596,7 @@
     },
     "defer_mailbox_preemption": {
       "first_seen": "rust-v0.158.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.158.0",
@@ -49606,7 +49606,7 @@
     },
     "deferred_executor": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49616,7 +49616,7 @@
     },
     "deferred_tool_world_state": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49630,7 +49630,7 @@
     },
     "elevated_windows_sandbox": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49640,7 +49640,7 @@
     },
     "enable_fanout": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49650,7 +49650,7 @@
     },
     "enable_mcp_apps": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49660,7 +49660,7 @@
     },
     "enable_request_compression": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49670,7 +49670,7 @@
     },
     "exec_permission_approvals": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49680,7 +49680,7 @@
     },
     "executed_tool_call_metadata": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49690,7 +49690,7 @@
     },
     "executor_capability_discovery": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49700,7 +49700,7 @@
     },
     "executor_capability_discovery_v2": {
       "first_seen": "rust-v0.164.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.164.0",
@@ -49710,7 +49710,7 @@
     },
     "experimental_windows_sandbox": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49720,7 +49720,7 @@
     },
     "external_agent_memory_import": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49730,7 +49730,7 @@
     },
     "external_migration": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49740,7 +49740,7 @@
     },
     "fast_mode": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49750,7 +49750,7 @@
     },
     "file_backed_tool_audio": {
       "first_seen": "rust-v0.171.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.171.0",
@@ -49760,7 +49760,7 @@
     },
     "gateway_setup_wizard": {
       "first_seen": "rust-v0.169.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.169.0",
@@ -49770,7 +49770,7 @@
     },
     "gcp_setup_wizard": {
       "first_seen": "rust-v0.167.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.167.0",
@@ -49780,7 +49780,7 @@
     },
     "goals": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49790,7 +49790,7 @@
     },
     "guardian_approval": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49800,7 +49800,7 @@
     },
     "guardian_audio_transcription": {
       "first_seen": "rust-v0.176.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.176.0",
@@ -49810,7 +49810,7 @@
     },
     "guardian_conversation_history_tools": {
       "first_seen": "rust-v0.160.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.160.0",
@@ -49820,7 +49820,7 @@
     },
     "guardian_denial_reconsideration": {
       "first_seen": "rust-v0.168.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.168.0",
@@ -49830,7 +49830,7 @@
     },
     "guardian_enhanced_node_repl_transcripts": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49840,7 +49840,7 @@
     },
     "guardian_ext": {
       "first_seen": "rust-v0.150.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.150.0",
@@ -49854,7 +49854,7 @@
     },
     "guardian_include_additional_context": {
       "first_seen": "rust-v0.168.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.168.0",
@@ -49864,7 +49864,7 @@
     },
     "guardian_native_action_framing": {
       "first_seen": "rust-v0.174.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.174.0",
@@ -49874,7 +49874,7 @@
     },
     "guardian_native_multi_agent_history": {
       "first_seen": "rust-v0.166.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.166.0",
@@ -49884,7 +49884,7 @@
     },
     "guardian_nested_approval_context": {
       "first_seen": "rust-v0.171.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.171.0",
@@ -49894,7 +49894,7 @@
     },
     "guardian_node_repl_transcript_images": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49904,7 +49904,7 @@
     },
     "guardian_recorded_items": {
       "first_seen": "rust-v0.165.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.165.0",
@@ -49914,7 +49914,7 @@
     },
     "guardian_reuse_parent_compaction": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49928,7 +49928,7 @@
     },
     "guardian_root_handoff_context": {
       "first_seen": "rust-v0.160.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.160.0",
@@ -49938,7 +49938,7 @@
     },
     "guardian_trust_orchestrator_connectors": {
       "first_seen": "rust-v0.163.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.163.0",
@@ -49948,7 +49948,7 @@
     },
     "guardianv2": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -49958,7 +49958,7 @@
     },
     "guardianv2.thread_context": {
       "first_seen": "rust-v0.154.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.154.0",
@@ -49976,7 +49976,7 @@
     },
     "guardianv2_decisions_comparison": {
       "first_seen": "rust-v0.162.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.162.0",
@@ -49986,7 +49986,7 @@
     },
     "guardianv3": {
       "first_seen": "rust-v0.165.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.165.0",
@@ -49996,7 +49996,7 @@
     },
     "guardianv3.shadow_enabled": {
       "first_seen": "rust-v0.174.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.174.0",
@@ -50006,7 +50006,7 @@
     },
     "hide_model_catalog_in_context": {
       "first_seen": "rust-v0.176.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.176.0",
@@ -50016,7 +50016,7 @@
     },
     "hooks": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50037,7 +50037,7 @@
     },
     "image_detail_original": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50047,7 +50047,7 @@
     },
     "image_generation": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50057,7 +50057,7 @@
     },
     "image_generation_animation": {
       "first_seen": "rust-v0.168.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.168.0",
@@ -50067,7 +50067,7 @@
     },
     "image_resize_notice": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50077,7 +50077,7 @@
     },
     "in_app_browser": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50087,7 +50087,7 @@
     },
     "in_app_chat": {
       "first_seen": "rust-v0.149.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.149.0",
@@ -50097,7 +50097,7 @@
     },
     "in_app_dictation": {
       "first_seen": "rust-v0.149.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.149.0",
@@ -50107,7 +50107,7 @@
     },
     "in_app_local_automation": {
       "first_seen": "rust-v0.150.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.150.0",
@@ -50117,7 +50117,7 @@
     },
     "in_app_updates": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50127,7 +50127,7 @@
     },
     "in_app_voice": {
       "first_seen": "rust-v0.161.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.161.0",
@@ -50137,7 +50137,7 @@
     },
     "incremental_exec_tools": {
       "first_seen": "rust-v0.167.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.167.0",
@@ -50147,7 +50147,7 @@
     },
     "incremental_tools": {
       "first_seen": "rust-v0.162.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.162.0",
@@ -50161,7 +50161,7 @@
     },
     "incremental_tools_legacy": {
       "first_seen": "rust-v0.167.1",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.167.1",
@@ -50175,7 +50175,7 @@
     },
     "incremental_tools_legacy_gcp": {
       "first_seen": "rust-v0.167.2",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.167.2",
@@ -50185,7 +50185,7 @@
     },
     "instant_interrupt": {
       "first_seen": "rust-v0.159.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.159.0",
@@ -50195,7 +50195,7 @@
     },
     "interrupt_on_cancel": {
       "first_seen": "rust-v0.167.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.167.0",
@@ -50205,7 +50205,7 @@
     },
     "item_ids": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50215,7 +50215,7 @@
     },
     "js_repl": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50225,7 +50225,7 @@
     },
     "js_repl_tools_only": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50235,7 +50235,7 @@
     },
     "local_thread_store_compression": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50245,7 +50245,7 @@
     },
     "local_thread_store_shared_compression": {
       "first_seen": "rust-v0.152.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.152.0",
@@ -50259,7 +50259,7 @@
     },
     "login_shell_package_path": {
       "first_seen": "rust-v0.161.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.161.0",
@@ -50269,7 +50269,7 @@
     },
     "mcp_2026_07_28": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50279,7 +50279,7 @@
     },
     "mcp_connection_sharing": {
       "first_seen": "rust-v0.166.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.166.0",
@@ -50293,7 +50293,7 @@
     },
     "mcp_lazy_stdio_startup": {
       "first_seen": "rust-v0.169.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.169.0",
@@ -50307,7 +50307,7 @@
     },
     "mcp_oauth_refresh_coordination": {
       "first_seen": "rust-v0.153.1",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.153.1",
@@ -50321,7 +50321,7 @@
     },
     "mcp_refresh_reason_telemetry": {
       "first_seen": "rust-v0.175.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.175.0",
@@ -50331,7 +50331,7 @@
     },
     "mcp_shared_repl_cwd": {
       "first_seen": "rust-v0.171.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.171.0",
@@ -50345,7 +50345,7 @@
     },
     "mcp_tool_list_changed": {
       "first_seen": "rust-v0.164.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.164.0",
@@ -50355,7 +50355,7 @@
     },
     "memories": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50365,7 +50365,7 @@
     },
     "mentions_v2": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50375,7 +50375,7 @@
     },
     "model_catalog_in_context": {
       "first_seen": "rust-v0.161.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.161.0",
@@ -50389,7 +50389,7 @@
     },
     "model_catalog_lookup": {
       "first_seen": "rust-v0.176.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.176.0",
@@ -50399,7 +50399,7 @@
     },
     "multi_agent": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50413,7 +50413,7 @@
     },
     "multi_agent_mode": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50423,7 +50423,7 @@
     },
     "multi_agent_v2": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50433,7 +50433,7 @@
     },
     "multi_agent_v2_dynamic_tools": {
       "first_seen": "rust-v0.162.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.162.0",
@@ -50443,7 +50443,7 @@
     },
     "multi_env_copy_file": {
       "first_seen": "rust-v0.164.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.164.0",
@@ -50453,7 +50453,7 @@
     },
     "multi_environment_mcp": {
       "first_seen": "rust-v0.170.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.170.0",
@@ -50463,7 +50463,7 @@
     },
     "network_proxy": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50473,7 +50473,7 @@
     },
     "non_prefixed_mcp_tool_names": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50483,7 +50483,7 @@
     },
     "nonfatal_clock_read_errors": {
       "first_seen": "rust-v0.156.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.156.0",
@@ -50493,7 +50493,7 @@
     },
     "omit_app_server_notification_media": {
       "first_seen": "rust-v0.152.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.152.0",
@@ -50503,7 +50503,7 @@
     },
     "omit_skill_descriptions": {
       "first_seen": "rust-v0.166.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.166.0",
@@ -50517,7 +50517,7 @@
     },
     "omit_tool_namespace_descriptions": {
       "first_seen": "rust-v0.176.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.176.0",
@@ -50527,7 +50527,7 @@
     },
     "output_token_replay": {
       "first_seen": "rust-v0.163.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.163.0",
@@ -50537,7 +50537,7 @@
     },
     "per_environment_context": {
       "first_seen": "rust-v0.171.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.171.0",
@@ -50547,7 +50547,7 @@
     },
     "personality": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50561,7 +50561,7 @@
     },
     "pets": {
       "first_seen": "rust-v0.175.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.175.0",
@@ -50571,7 +50571,7 @@
     },
     "pets_creation": {
       "first_seen": "rust-v0.175.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.175.0",
@@ -50581,7 +50581,7 @@
     },
     "plugin_discovery_prefetch": {
       "first_seen": "rust-v0.166.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.166.0",
@@ -50595,7 +50595,7 @@
     },
     "plugin_hooks": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50605,7 +50605,7 @@
     },
     "plugin_sharing": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50615,7 +50615,7 @@
     },
     "plugins": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50625,7 +50625,7 @@
     },
     "powershell_shell_version": {
       "first_seen": "rust-v0.152.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.152.0",
@@ -50635,7 +50635,7 @@
     },
     "prediction_preserve_parent_tools": {
       "first_seen": "rust-v0.165.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.165.0",
@@ -50645,7 +50645,7 @@
     },
     "prefer_mxc": {
       "first_seen": "rust-v0.157.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.157.0",
@@ -50655,7 +50655,7 @@
     },
     "prevent_idle_sleep": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50665,7 +50665,7 @@
     },
     "psp": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50675,7 +50675,7 @@
     },
     "realtime_conversation": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50701,7 +50701,7 @@
     },
     "realtime_frames_local": {
       "first_seen": "rust-v0.172.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.172.0",
@@ -50711,7 +50711,7 @@
     },
     "reasoning_effort_override": {
       "first_seen": "rust-v0.154.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.154.0",
@@ -50725,7 +50725,7 @@
     },
     "recommended_plugins": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50735,7 +50735,7 @@
     },
     "remote_compaction_v2": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50749,7 +50749,7 @@
     },
     "remote_control": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50759,7 +50759,7 @@
     },
     "remote_models": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50769,7 +50769,7 @@
     },
     "remote_plugin": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50779,7 +50779,7 @@
     },
     "request_permissions_tool": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50789,7 +50789,7 @@
     },
     "request_rule": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50799,7 +50799,7 @@
     },
     "resize_all_images": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50809,7 +50809,7 @@
     },
     "respect_system_proxy": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50823,7 +50823,7 @@
     },
     "responses_websockets": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50833,7 +50833,7 @@
     },
     "responses_websockets_v2": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50843,7 +50843,7 @@
     },
     "restored_history_prewarm": {
       "first_seen": "rust-v0.171.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.171.0",
@@ -50853,7 +50853,7 @@
     },
     "retain_client_developer_messages": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50863,7 +50863,7 @@
     },
     "retain_client_tool_outputs": {
       "first_seen": "rust-v0.163.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.163.0",
@@ -50877,7 +50877,7 @@
     },
     "rollout_budget": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50887,7 +50887,7 @@
     },
     "runtime_agent_instances": {
       "first_seen": "rust-v0.164.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.164.0",
@@ -50897,7 +50897,7 @@
     },
     "runtime_metrics": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50907,7 +50907,7 @@
     },
     "safe_image_decoder": {
       "first_seen": "rust-v0.171.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.171.0",
@@ -50917,7 +50917,7 @@
     },
     "search_tool": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50927,7 +50927,7 @@
     },
     "secret_auth_storage": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50937,7 +50937,7 @@
     },
     "send_async_message": {
       "first_seen": "rust-v0.149.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.149.0",
@@ -50947,7 +50947,7 @@
     },
     "send_message_to_user_async": {
       "first_seen": "rust-v0.156.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.156.0",
@@ -50957,7 +50957,7 @@
     },
     "shell_snapshot": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50967,7 +50967,7 @@
     },
     "shell_snapshot_v2": {
       "first_seen": "rust-v0.150.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.150.0",
@@ -50977,7 +50977,7 @@
     },
     "shell_tool": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -50987,7 +50987,7 @@
     },
     "shell_zsh_fork": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -51001,7 +51001,7 @@
     },
     "simplified_selection_hints": {
       "first_seen": "rust-v0.166.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.166.0",
@@ -51011,7 +51011,7 @@
     },
     "skill_catalog_deltas": {
       "first_seen": "rust-v0.166.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.166.0",
@@ -51021,7 +51021,7 @@
     },
     "skill_env_var_dependency_prompt": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -51031,7 +51031,7 @@
     },
     "skill_mcp_dependency_install": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -51041,7 +51041,7 @@
     },
     "skill_search": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -51055,7 +51055,7 @@
     },
     "skip_host_skill_discovery": {
       "first_seen": "rust-v0.151.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.151.0",
@@ -51065,7 +51065,7 @@
     },
     "sleep_tool": {
       "first_seen": "rust-v0.152.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.152.0",
@@ -51075,7 +51075,7 @@
     },
     "sqlite": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -51085,7 +51085,7 @@
     },
     "stable_environment_tools": {
       "first_seen": "rust-v0.162.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.162.0",
@@ -51099,7 +51099,7 @@
     },
     "standalone_web_search": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -51109,7 +51109,7 @@
     },
     "statsig_gates": {
       "first_seen": "rust-v0.174.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.174.0",
@@ -51119,7 +51119,7 @@
     },
     "steer": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -51129,7 +51129,7 @@
     },
     "step_model_switching": {
       "first_seen": "rust-v0.151.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.151.0",
@@ -51139,7 +51139,7 @@
     },
     "subagent_default_context_limits": {
       "first_seen": "rust-v0.163.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.163.0",
@@ -51149,7 +51149,7 @@
     },
     "subagent_thread_environments": {
       "first_seen": "rust-v0.164.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.164.0",
@@ -51159,7 +51159,7 @@
     },
     "suppress_model_change_announcements": {
       "first_seen": "rust-v0.167.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.167.0",
@@ -51169,7 +51169,7 @@
     },
     "system_proxy_fallback": {
       "first_seen": "rust-v0.156.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.156.0",
@@ -51179,7 +51179,7 @@
     },
     "terminal_resize_reflow": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -51189,7 +51189,7 @@
     },
     "terminal_visualization_instructions": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -51199,7 +51199,7 @@
     },
     "token_budget": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -51209,7 +51209,7 @@
     },
     "tool_call_mcp_elicitation": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -51219,7 +51219,7 @@
     },
     "tool_search": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -51229,7 +51229,7 @@
     },
     "tool_search_always_defer_mcp_tools": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -51239,7 +51239,7 @@
     },
     "tool_suggest": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -51249,7 +51249,7 @@
     },
     "transcript_v2": {
       "first_seen": "rust-v0.150.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.150.0",
@@ -51267,7 +51267,7 @@
     },
     "tui_app_server": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -51277,7 +51277,7 @@
     },
     "tui_dots": {
       "first_seen": "rust-v0.176.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.176.0",
@@ -51287,7 +51287,7 @@
     },
     "tui_extensions_statusline": {
       "first_seen": "rust-v0.167.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.167.0",
@@ -51301,7 +51301,7 @@
     },
     "tui_multi_backend": {
       "first_seen": "rust-v0.165.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.165.0",
@@ -51315,7 +51315,7 @@
     },
     "tui_workspace": {
       "first_seen": "rust-v0.168.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.168.0",
@@ -51329,7 +51329,7 @@
     },
     "ultrafast_mode": {
       "first_seen": "rust-v0.162.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.162.0",
@@ -51339,7 +51339,7 @@
     },
     "unavailable_dummy_tools": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -51349,7 +51349,7 @@
     },
     "unbounded_connection_retries": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -51359,7 +51359,7 @@
     },
     "undo": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -51369,7 +51369,7 @@
     },
     "unified_exec": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -51379,7 +51379,7 @@
     },
     "unified_exec_tty": {
       "first_seen": "rust-v0.154.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.154.0",
@@ -51389,7 +51389,7 @@
     },
     "unified_exec_zsh_fork": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -51403,7 +51403,7 @@
     },
     "unified_image_budget": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -51417,7 +51417,7 @@
     },
     "untrusted_as_tool_output": {
       "first_seen": "rust-v0.166.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.166.0",
@@ -51431,7 +51431,7 @@
     },
     "use_agent_identity": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -51441,7 +51441,7 @@
     },
     "use_legacy_landlock": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -51451,7 +51451,7 @@
     },
     "use_linux_sandbox_bwrap": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -51461,7 +51461,7 @@
     },
     "use_xaa": {
       "first_seen": "rust-v0.156.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.156.0",
@@ -51471,7 +51471,7 @@
     },
     "utc_environment_date": {
       "first_seen": "rust-v0.171.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.171.0",
@@ -51481,7 +51481,7 @@
     },
     "view_image": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -51491,7 +51491,7 @@
     },
     "wake_on_agent_messages": {
       "first_seen": "rust-v0.164.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.164.0",
@@ -51501,7 +51501,7 @@
     },
     "web_search_cached": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -51511,7 +51511,7 @@
     },
     "web_search_indexed_default": {
       "first_seen": "rust-v0.174.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.174.0",
@@ -51521,7 +51521,7 @@
     },
     "web_search_request": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -51531,7 +51531,7 @@
     },
     "windows_sandbox_service": {
       "first_seen": "rust-v0.154.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.154.0",
@@ -51541,7 +51541,7 @@
     },
     "workspace_dependencies": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -51551,7 +51551,7 @@
     },
     "workspace_owner_usage_nudge": {
       "first_seen": "rust-v0.148.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.148.0",
@@ -51561,7 +51561,7 @@
     },
     "worktrees": {
       "first_seen": "rust-v0.154.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.154.0",
@@ -51579,7 +51579,7 @@
     },
     "write_stdin_approval": {
       "first_seen": "rust-v0.151.0",
-      "last_seen": "rust-v0.177.0",
+      "last_seen": "rust-v0.177.3",
       "stages": [
         {
           "at": "rust-v0.151.0",
