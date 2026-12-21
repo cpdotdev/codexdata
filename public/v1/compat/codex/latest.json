@@ -2192,6 +2192,17 @@
       "releaseNotesUrl": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.3"
     },
     {
+      "version": "0.180.0-alpha.14",
+      "channel": "alpha",
+      "publishedAt": "2026-12-21T05:00:42Z",
+      "probedAt": "2026-12-21T05:26:57.872Z",
+      "platform": "linux-x64",
+      "configLoad": "ok",
+      "regressions": [],
+      "deprecations": [],
+      "releaseNotesUrl": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.14"
+    },
+    {
       "version": "0.180.0-alpha.2",
       "channel": "alpha",
       "publishedAt": "2026-12-16T04:53:59Z",
