@@ -6,10 +6,10 @@
   ],
   "counts": {
     "total": 254,
-    "annotated": 249,
+    "annotated": 254,
     "locales": {
       "en": 1,
-      "zh": 249
+      "zh": 254
     }
   },
   "flags": [
@@ -680,7 +680,14 @@
           }
         ]
       },
-      "annotation": null
+      "annotation": {
+        "i18n": {
+          "zh": {
+            "title": "ChatGPT 账号切换",
+            "summary": "允许管理并切换多个已保存的 ChatGPT 登录账号。"
+          }
+        }
+      }
     },
     {
       "key": "chronicle",
@@ -3070,7 +3077,14 @@
           }
         ]
       },
-      "annotation": null
+      "annotation": {
+        "i18n": {
+          "zh": {
+            "title": "读取主机技能",
+            "summary": "跨主机、云端与执行器解析技能名称和内置资源。"
+          }
+        }
+      }
     },
     {
       "key": "image_detail_original",
@@ -4395,7 +4409,14 @@
           }
         ]
       },
-      "annotation": null
+      "annotation": {
+        "i18n": {
+          "zh": {
+            "title": "无路径主机技能",
+            "summary": "在模型提示中仅公布主机技能名称，不包含文件系统路径。"
+          }
+        }
+      }
     },
     {
       "key": "per_environment_context",
@@ -4723,7 +4744,14 @@
           }
         ]
       },
-      "annotation": null
+      "annotation": {
+        "i18n": {
+          "zh": {
+            "title": "优先使用搜索 MCP",
+            "summary": "启动符合条件的本地 CLI 线程时优先使用 Search MCP。"
+          }
+        }
+      }
     },
     {
       "key": "prevent_idle_sleep",
@@ -5304,7 +5332,14 @@
           }
         ]
       },
-      "annotation": null
+      "annotation": {
+        "i18n": {
+          "zh": {
+            "title": "MCP 复用执行器配置",
+            "summary": "在 MCP 发现过程中复用已完成的执行器配置读取结果。"
+          }
+        }
+      }
     },
     {
       "key": "rollout_budget",

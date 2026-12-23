@@ -1,0 +1,9 @@
+{
+  "key": "reuse_executor_config_for_mcp",
+  "i18n": {
+    "zh": {
+      "title": "MCP 复用执行器配置",
+      "summary": "在 MCP 发现过程中复用已完成的执行器配置读取结果。"
+    }
+  }
+}
