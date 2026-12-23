@@ -1,0 +1,9 @@
+{
+  "key": "prefer_search_mcp",
+  "i18n": {
+    "zh": {
+      "title": "优先使用搜索 MCP",
+      "summary": "启动符合条件的本地 CLI 线程时优先使用 Search MCP。"
+    }
+  }
+}

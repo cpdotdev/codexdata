@@ -1,19 +1,15 @@
 {
   "dataset": "codex-feature-flags",
-  "snapshot_tag": "rust-v0.177.0",
+  "snapshot_tag": "rust-v0.179.0",
   "applies_to": [
-    "rust-v0.177.0",
-    "rust-v0.177.1",
-    "rust-v0.177.2",
-    "rust-v0.177.3",
-    "rust-v0.177.4"
+    "rust-v0.179.0"
   ],
   "counts": {
-    "total": 249,
-    "annotated": 249,
+    "total": 254,
+    "annotated": 254,
     "locales": {
       "en": 1,
-      "zh": 249
+      "zh": 254
     }
   },
   "flags": [
@@ -27,7 +23,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.156.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.156.0",
@@ -54,7 +50,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.168.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.168.0",
@@ -85,7 +81,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.156.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.156.0",
@@ -113,7 +109,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.161.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.161.0",
@@ -141,7 +137,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.155.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.155.0",
@@ -173,7 +169,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.164.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.164.0",
@@ -200,7 +196,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -227,7 +223,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -259,7 +255,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -288,7 +284,7 @@
       ],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -315,7 +311,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.167.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.167.0",
@@ -342,7 +338,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -369,7 +365,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -396,7 +392,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.163.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.163.0",
@@ -424,7 +420,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.168.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.168.0",
@@ -451,7 +447,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -478,7 +474,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -505,7 +501,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.151.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.151.0",
@@ -536,7 +532,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.161.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.161.0",
@@ -564,7 +560,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -592,7 +588,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -620,7 +616,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -649,7 +645,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.171.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.171.0",
@@ -667,6 +663,33 @@
       }
     },
     {
+      "key": "chatgpt_account_switching",
+      "variant": "ChatgptAccountSwitching",
+      "stage": "under development",
+      "default_enabled": false,
+      "doc": "Allow managing multiple saved ChatGPT logins.",
+      "experimental": null,
+      "legacy_aliases": [],
+      "history": {
+        "first_seen": "rust-v0.178.0",
+        "last_seen": "rust-v0.179.0",
+        "stages": [
+          {
+            "at": "rust-v0.178.0",
+            "stage": "under development"
+          }
+        ]
+      },
+      "annotation": {
+        "i18n": {
+          "zh": {
+            "title": "ChatGPT 账号切换",
+            "summary": "允许管理并切换多个已保存的 ChatGPT 登录账号。"
+          }
+        }
+      }
+    },
+    {
       "key": "chronicle",
       "variant": "Chronicle",
       "stage": "under development",
@@ -678,7 +701,7 @@
       ],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -712,7 +735,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.161.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.161.0",
@@ -744,7 +767,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.168.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.168.0",
@@ -771,7 +794,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -799,7 +822,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.174.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.174.0",
@@ -826,7 +849,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -853,7 +876,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -880,7 +903,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.163.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.163.0",
@@ -915,7 +938,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.167.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.167.0",
@@ -946,7 +969,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -978,7 +1001,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.174.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.174.0",
@@ -1005,7 +1028,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -1032,7 +1055,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.162.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.162.0",
@@ -1059,7 +1082,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.151.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.151.0",
@@ -1086,7 +1109,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.176.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.176.0",
@@ -1113,7 +1136,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.163.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.163.0",
@@ -1145,7 +1168,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.162.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.162.0",
@@ -1172,7 +1195,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.155.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.155.0",
@@ -1199,7 +1222,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -1226,7 +1249,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -1253,7 +1276,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.168.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.168.0",
@@ -1288,7 +1311,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.174.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.174.0",
@@ -1315,7 +1338,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.150.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.150.0",
@@ -1346,7 +1369,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.176.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.176.0",
@@ -1373,7 +1396,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -1401,7 +1424,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -1432,7 +1455,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.176.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.176.0",
@@ -1459,7 +1482,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.172.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.172.0",
@@ -1486,7 +1509,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.150.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.150.0",
@@ -1517,7 +1540,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.153.1",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.153.1",
@@ -1544,7 +1567,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.163.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.163.0",
@@ -1572,7 +1595,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.166.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.166.0",
@@ -1599,7 +1622,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -1626,7 +1649,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.149.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.149.0",
@@ -1653,7 +1676,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.156.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.156.0",
@@ -1685,7 +1708,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.173.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.173.0",
@@ -1713,7 +1736,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.169.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.169.0",
@@ -1741,7 +1764,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -1768,7 +1791,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.176.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.176.0",
@@ -1795,7 +1818,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.177.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.177.0",
@@ -1815,18 +1838,22 @@
     {
       "key": "defer_environment_context",
       "variant": "DeferEnvironmentContext",
-      "stage": "under development",
+      "stage": "removed",
       "default_enabled": false,
-      "doc": "Keep environment IDs in the prompt and expose details through the info tool.",
+      "doc": "Removed compatibility flag. Environment context deferral is controlled by the model catalog.",
       "experimental": null,
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.176.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.176.0",
             "stage": "under development"
+          },
+          {
+            "at": "rust-v0.179.0",
+            "stage": "removed"
           }
         ]
       },
@@ -1849,7 +1876,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.176.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.176.0",
@@ -1876,7 +1903,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.174.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.174.0",
@@ -1903,7 +1930,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.158.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.158.0",
@@ -1930,7 +1957,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -1957,7 +1984,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -1988,7 +2015,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -2015,7 +2042,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -2042,7 +2069,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -2069,7 +2096,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -2098,7 +2125,7 @@
       ],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -2125,7 +2152,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -2152,7 +2179,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -2179,7 +2206,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.164.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.164.0",
@@ -2208,7 +2235,7 @@
       ],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -2228,18 +2255,22 @@
     {
       "key": "external_agent_memory_import",
       "variant": "ExternalAgentMemoryImport",
-      "stage": "under development",
-      "default_enabled": false,
+      "stage": "stable",
+      "default_enabled": true,
       "doc": "Enable importing project-scoped memory from external agents.",
       "experimental": null,
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
             "stage": "under development"
+          },
+          {
+            "at": "rust-v0.179.0",
+            "stage": "stable"
           }
         ]
       },
@@ -2262,7 +2293,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -2289,7 +2320,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -2316,7 +2347,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.171.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.171.0",
@@ -2343,7 +2374,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.169.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.169.0",
@@ -2370,7 +2401,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.167.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.167.0",
@@ -2397,7 +2428,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -2424,7 +2455,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -2451,7 +2482,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.176.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.176.0",
@@ -2478,7 +2509,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.160.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.160.0",
@@ -2505,7 +2536,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.168.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.168.0",
@@ -2532,7 +2563,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -2559,7 +2590,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.150.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.150.0",
@@ -2590,7 +2621,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.168.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.168.0",
@@ -2617,7 +2648,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.174.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.174.0",
@@ -2644,7 +2675,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.166.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.166.0",
@@ -2672,7 +2703,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.171.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.171.0",
@@ -2699,7 +2730,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -2726,7 +2757,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.165.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.165.0",
@@ -2753,7 +2784,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -2784,7 +2815,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.160.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.160.0",
@@ -2811,7 +2842,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.163.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.163.0",
@@ -2838,7 +2869,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -2865,7 +2896,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.154.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.154.0",
@@ -2901,7 +2932,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.162.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.162.0",
@@ -2928,7 +2959,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.165.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.165.0",
@@ -2955,7 +2986,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.174.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.174.0",
@@ -2982,7 +3013,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.176.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.176.0",
@@ -3011,7 +3042,7 @@
       ],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -3029,6 +3060,33 @@
       }
     },
     {
+      "key": "host_skills_read",
+      "variant": "HostSkillsRead",
+      "stage": "under development",
+      "default_enabled": false,
+      "doc": "Resolve skill names and bundled resources across host, Cloud, and executor.",
+      "experimental": null,
+      "legacy_aliases": [],
+      "history": {
+        "first_seen": "rust-v0.178.0",
+        "last_seen": "rust-v0.179.0",
+        "stages": [
+          {
+            "at": "rust-v0.178.0",
+            "stage": "under development"
+          }
+        ]
+      },
+      "annotation": {
+        "i18n": {
+          "zh": {
+            "title": "读取主机技能",
+            "summary": "跨主机、云端与执行器解析技能名称和内置资源。"
+          }
+        }
+      }
+    },
+    {
       "key": "image_detail_original",
       "variant": "ImageDetailOriginal",
       "stage": "removed",
@@ -3038,7 +3096,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -3067,7 +3125,7 @@
       ],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -3094,7 +3152,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.168.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.168.0",
@@ -3121,7 +3179,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -3148,7 +3206,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -3176,7 +3234,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.149.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.149.0",
@@ -3204,7 +3262,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.149.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.149.0",
@@ -3232,7 +3290,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.150.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.150.0",
@@ -3260,7 +3318,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -3288,7 +3346,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.161.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.161.0",
@@ -3316,7 +3374,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.167.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.167.0",
@@ -3343,7 +3401,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.162.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.162.0",
@@ -3374,7 +3432,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.167.1",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.167.1",
@@ -3405,7 +3463,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.167.2",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.167.2",
@@ -3432,7 +3490,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.159.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.159.0",
@@ -3459,7 +3517,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.167.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.167.0",
@@ -3486,7 +3544,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -3513,7 +3571,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -3540,7 +3598,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -3567,7 +3625,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -3595,7 +3653,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.152.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.152.0",
@@ -3630,7 +3688,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.161.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.161.0",
@@ -3658,7 +3716,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -3685,7 +3743,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.166.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.166.0",
@@ -3716,7 +3774,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.169.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.169.0",
@@ -3747,7 +3805,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.153.1",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.153.1",
@@ -3778,7 +3836,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.175.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.175.0",
@@ -3805,7 +3863,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.171.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.171.0",
@@ -3836,7 +3894,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.164.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.164.0",
@@ -3865,7 +3923,7 @@
       ],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -3892,7 +3950,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -3919,7 +3977,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.161.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.161.0",
@@ -3950,7 +4008,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.176.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.176.0",
@@ -3979,7 +4037,7 @@
       ],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -4010,7 +4068,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -4037,7 +4095,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -4064,7 +4122,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.162.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.162.0",
@@ -4091,7 +4149,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.164.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.164.0",
@@ -4118,7 +4176,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.170.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.170.0",
@@ -4149,7 +4207,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -4176,7 +4234,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -4203,7 +4261,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.156.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.156.0",
@@ -4230,7 +4288,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.152.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.152.0",
@@ -4257,7 +4315,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.166.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.166.0",
@@ -4288,7 +4346,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.176.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.176.0",
@@ -4315,7 +4373,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.163.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.163.0",
@@ -4334,6 +4392,33 @@
       }
     },
     {
+      "key": "pathless_host_skills",
+      "variant": "PathlessHostSkills",
+      "stage": "under development",
+      "default_enabled": false,
+      "doc": "Advertise host skill names without filesystem paths in the model prompt.",
+      "experimental": null,
+      "legacy_aliases": [],
+      "history": {
+        "first_seen": "rust-v0.178.0",
+        "last_seen": "rust-v0.179.0",
+        "stages": [
+          {
+            "at": "rust-v0.178.0",
+            "stage": "under development"
+          }
+        ]
+      },
+      "annotation": {
+        "i18n": {
+          "zh": {
+            "title": "无路径主机技能",
+            "summary": "在模型提示中仅公布主机技能名称，不包含文件系统路径。"
+          }
+        }
+      }
+    },
+    {
       "key": "per_environment_context",
       "variant": "PerEnvironmentContext",
       "stage": "under development",
@@ -4343,7 +4428,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.171.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.171.0",
@@ -4370,7 +4455,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -4402,7 +4487,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.175.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.175.0",
@@ -4429,7 +4514,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.175.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.175.0",
@@ -4456,7 +4541,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.166.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.166.0",
@@ -4488,7 +4573,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -4515,7 +4600,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -4542,7 +4627,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -4569,7 +4654,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.152.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.152.0",
@@ -4596,7 +4681,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.165.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.165.0",
@@ -4623,7 +4708,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.157.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.157.0",
@@ -4637,6 +4722,33 @@
             "title": "优先使用原生 Windows 沙箱",
             "summary": "本机原生 Windows 沙箱（MXC）可用时优先使用，并保留旧沙箱作为回退。",
             "note": "源码未展开 MXC 缩写，具体含义未确认。"
+          }
+        }
+      }
+    },
+    {
+      "key": "prefer_search_mcp",
+      "variant": "PreferSearchMcp",
+      "stage": "under development",
+      "default_enabled": false,
+      "doc": "Prefer Search MCP for eligible local CLI thread launches.",
+      "experimental": null,
+      "legacy_aliases": [],
+      "history": {
+        "first_seen": "rust-v0.178.0",
+        "last_seen": "rust-v0.179.0",
+        "stages": [
+          {
+            "at": "rust-v0.178.0",
+            "stage": "under development"
+          }
+        ]
+      },
+      "annotation": {
+        "i18n": {
+          "zh": {
+            "title": "优先使用搜索 MCP",
+            "summary": "启动符合条件的本地 CLI 线程时优先使用 Search MCP。"
           }
         }
       }
@@ -4657,7 +4769,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -4684,7 +4796,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -4712,7 +4824,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -4755,7 +4867,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.172.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.172.0",
@@ -4783,7 +4895,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.154.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.154.0",
@@ -4814,7 +4926,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -4841,7 +4953,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -4873,7 +4985,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -4900,7 +5012,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -4927,7 +5039,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -4955,7 +5067,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -4982,7 +5094,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -5009,7 +5121,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -5040,7 +5152,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -5073,7 +5185,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -5100,7 +5212,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -5122,12 +5234,12 @@
       "variant": "RestoredHistoryPrewarm",
       "stage": "under development",
       "default_enabled": false,
-      "doc": "Warm persisted thread history before the first generation on cold resume.",
+      "doc": "Use a base warm-up on cold resume after history restoration.",
       "experimental": null,
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.171.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.171.0",
@@ -5154,7 +5266,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -5181,7 +5293,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.163.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.163.0",
@@ -5203,6 +5315,33 @@
       }
     },
     {
+      "key": "reuse_executor_config_for_mcp",
+      "variant": "ReuseExecutorConfigForMcp",
+      "stage": "under development",
+      "default_enabled": false,
+      "doc": "Reuse completed executor config reads during MCP discovery.",
+      "experimental": null,
+      "legacy_aliases": [],
+      "history": {
+        "first_seen": "rust-v0.178.0",
+        "last_seen": "rust-v0.179.0",
+        "stages": [
+          {
+            "at": "rust-v0.178.0",
+            "stage": "under development"
+          }
+        ]
+      },
+      "annotation": {
+        "i18n": {
+          "zh": {
+            "title": "MCP 复用执行器配置",
+            "summary": "在 MCP 发现过程中复用已完成的执行器配置读取结果。"
+          }
+        }
+      }
+    },
+    {
       "key": "rollout_budget",
       "variant": "RolloutBudget",
       "stage": "under development",
@@ -5212,7 +5351,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -5239,7 +5378,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.164.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.164.0",
@@ -5266,7 +5405,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -5293,7 +5432,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.171.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.171.0",
@@ -5320,7 +5459,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -5348,7 +5487,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -5376,7 +5515,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.149.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.149.0",
@@ -5403,7 +5542,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.156.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.156.0",
@@ -5430,7 +5569,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -5457,7 +5596,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.150.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.150.0",
@@ -5484,7 +5623,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -5511,7 +5650,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -5542,7 +5681,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.166.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.166.0",
@@ -5569,7 +5708,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.166.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.166.0",
@@ -5596,7 +5735,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -5623,7 +5762,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -5650,7 +5789,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -5682,7 +5821,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.151.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.151.0",
@@ -5709,7 +5848,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.152.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.152.0",
@@ -5736,7 +5875,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -5763,7 +5902,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.162.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.162.0",
@@ -5794,7 +5933,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -5821,7 +5960,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.174.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.174.0",
@@ -5849,7 +5988,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -5876,7 +6015,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.151.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.151.0",
@@ -5903,7 +6042,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.163.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.163.0",
@@ -5930,7 +6069,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.164.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.164.0",
@@ -5957,7 +6096,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.167.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.167.0",
@@ -5984,7 +6123,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.156.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.156.0",
@@ -6011,7 +6150,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -6038,7 +6177,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -6065,7 +6204,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -6092,7 +6231,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -6119,7 +6258,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -6146,7 +6285,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -6173,7 +6312,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -6200,7 +6339,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.150.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.150.0",
@@ -6236,7 +6375,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -6263,7 +6402,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.176.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.176.0",
@@ -6283,18 +6422,14 @@
     {
       "key": "tui_extensions_statusline",
       "variant": "TuiExtensionsStatusLine",
-      "stage": "experimental",
-      "default_enabled": false,
-      "doc": "Enable experimental MCP status line providers.",
-      "experimental": {
-        "name": "Custom status line",
-        "menu_description": "Restart the TUI, then use /statusline.",
-        "announcement": null
-      },
+      "stage": "stable",
+      "default_enabled": true,
+      "doc": "Enable custom MCP status line providers.",
+      "experimental": null,
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.167.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.167.0",
@@ -6303,6 +6438,10 @@
           {
             "at": "rust-v0.171.0",
             "stage": "experimental"
+          },
+          {
+            "at": "rust-v0.178.0",
+            "stage": "stable"
           }
         ]
       },
@@ -6320,18 +6459,14 @@
     {
       "key": "tui_multi_backend",
       "variant": "TuiMultiBackend",
-      "stage": "experimental",
-      "default_enabled": false,
+      "stage": "stable",
+      "default_enabled": true,
       "doc": "Allow the TUI to discover and select among multiple conversation backends.",
-      "experimental": {
-        "name": "Local and Cloud tasks",
-        "menu_description": "Restart a local macOS or Linux TUI for /agents.",
-        "announcement": null
-      },
+      "experimental": null,
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.165.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.165.0",
@@ -6340,6 +6475,10 @@
           {
             "at": "rust-v0.176.0",
             "stage": "experimental"
+          },
+          {
+            "at": "rust-v0.178.0",
+            "stage": "stable"
           }
         ]
       },
@@ -6362,7 +6501,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.168.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.168.0",
@@ -6393,7 +6532,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.162.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.162.0",
@@ -6421,7 +6560,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -6448,7 +6587,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -6475,7 +6614,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -6504,7 +6643,7 @@
       ],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -6531,7 +6670,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.154.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.154.0",
@@ -6558,7 +6697,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -6589,7 +6728,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -6620,7 +6759,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.166.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.166.0",
@@ -6651,7 +6790,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -6678,7 +6817,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -6705,7 +6844,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -6732,7 +6871,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.156.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.156.0",
@@ -6760,7 +6899,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.171.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.171.0",
@@ -6787,7 +6926,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -6814,7 +6953,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.164.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.164.0",
@@ -6841,7 +6980,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -6868,7 +7007,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.174.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.174.0",
@@ -6897,7 +7036,7 @@
       ],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -6924,7 +7063,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.154.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.154.0",
@@ -6951,7 +7090,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -6978,7 +7117,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.148.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.148.0",
@@ -7005,7 +7144,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.154.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.154.0",
@@ -7040,7 +7179,7 @@
       "legacy_aliases": [],
       "history": {
         "first_seen": "rust-v0.151.0",
-        "last_seen": "rust-v0.177.4",
+        "last_seen": "rust-v0.179.0",
         "stages": [
           {
             "at": "rust-v0.151.0",

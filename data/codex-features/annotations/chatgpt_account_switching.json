@@ -1,0 +1,9 @@
+{
+  "key": "chatgpt_account_switching",
+  "i18n": {
+    "zh": {
+      "title": "ChatGPT 账号切换",
+      "summary": "允许管理并切换多个已保存的 ChatGPT 登录账号。"
+    }
+  }
+}

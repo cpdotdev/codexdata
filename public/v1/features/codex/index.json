@@ -1,7 +1,7 @@
 {
   "dataset": "codex-feature-flags",
   "latest": {
-    "tag": "rust-v0.177.4",
+    "tag": "rust-v0.179.0",
     "url": "https://data.cp.dev/v1/features/codex/latest.json"
   },
   "verified_tags": [
@@ -234,6 +234,16 @@
       "tag": "rust-v0.177.4",
       "snapshot_tag": "rust-v0.177.0",
       "url": "https://data.cp.dev/v1/features/codex/rust-v0.177.4.json"
+    },
+    {
+      "tag": "rust-v0.178.0",
+      "snapshot_tag": "rust-v0.178.0",
+      "url": "https://data.cp.dev/v1/features/codex/rust-v0.178.0.json"
+    },
+    {
+      "tag": "rust-v0.179.0",
+      "snapshot_tag": "rust-v0.179.0",
+      "url": "https://data.cp.dev/v1/features/codex/rust-v0.179.0.json"
     }
   ],
   "source_files": [
