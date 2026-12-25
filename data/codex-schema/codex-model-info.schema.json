@@ -395,6 +395,57 @@
             }
           }
         },
+        "plugins": {
+          "type": ["object", "null"],
+          "description": "0.168+: wording for generic, selected and recommended plugins, independent of plugin availability and authorization. Missing, null, blank or invalid text (over its byte limit, or without a required placeholder) does not reject the response. Older clients ignore the key.",
+          "properties": {
+            "generic": {
+              "type": ["object", "null"],
+              "properties": {
+                "intro": {
+                  "$ref": "#/$defs/NullableString"
+                },
+                "usage_instructions": {
+                  "$ref": "#/$defs/NullableString"
+                }
+              }
+            },
+            "selected": {
+              "type": ["object", "null"],
+              "properties": {
+                "intro": {
+                  "$ref": "#/$defs/NullableString"
+                },
+                "search_tools": {
+                  "$ref": "#/$defs/NullableString"
+                },
+                "skill_namespace": {
+                  "$ref": "#/$defs/NullableString"
+                },
+                "apps": {
+                  "$ref": "#/$defs/NullableString"
+                },
+                "mcp_servers": {
+                  "$ref": "#/$defs/NullableString"
+                },
+                "closing": {
+                  "$ref": "#/$defs/NullableString"
+                },
+                "omitted": {
+                  "$ref": "#/$defs/NullableString"
+                }
+              }
+            },
+            "recommendations": {
+              "type": ["object", "null"],
+              "properties": {
+                "intro": {
+                  "$ref": "#/$defs/NullableString"
+                }
+              }
+            }
+          }
+        },
         "content_filter_guidance": {
           "$ref": "#/$defs/NullableString",
           "description": "0.160+: developer guidance after a content-filter block; blank or over 512 UTF-8 bytes uses the bundled text."
@@ -426,6 +477,140 @@
         "tools": {
           "type": ["object", "null"],
           "properties": {
+            "history": {
+              "type": ["object", "null"],
+              "description": "0.165+: Memento V2 history namespace and tool messages. Older clients ignore the key.",
+              "properties": {
+                "namespace_description": {
+                  "$ref": "#/$defs/NullableString"
+                },
+                "list_windows": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "$ref": "#/$defs/ToolMessage"
+                    }
+                  ]
+                },
+                "list_items": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "$ref": "#/$defs/ToolMessage"
+                    }
+                  ]
+                },
+                "read_item": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "$ref": "#/$defs/ToolMessage"
+                    }
+                  ]
+                },
+                "search_contents": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "$ref": "#/$defs/ToolMessage"
+                    }
+                  ]
+                }
+              }
+            },
+            "notes": {
+              "type": ["object", "null"],
+              "description": "0.165+: Memento V2 notes namespace and tool messages. Older clients ignore the key.",
+              "properties": {
+                "namespace_description": {
+                  "$ref": "#/$defs/NullableString"
+                },
+                "list_files_by_prefix": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "$ref": "#/$defs/ToolMessage"
+                    }
+                  ]
+                },
+                "read_file": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "$ref": "#/$defs/ToolMessage"
+                    }
+                  ]
+                },
+                "search_contents": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "$ref": "#/$defs/ToolMessage"
+                    }
+                  ]
+                },
+                "append_to_file": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "$ref": "#/$defs/ToolMessage"
+                    }
+                  ]
+                },
+                "write_file": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "$ref": "#/$defs/ToolMessage"
+                    }
+                  ]
+                }
+              }
+            },
+            "context_management": {
+              "type": ["object", "null"],
+              "description": "0.165+: Memento V2 context-window control tool messages. Older clients ignore the key.",
+              "properties": {
+                "new_context": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "$ref": "#/$defs/ToolMessage"
+                    }
+                  ]
+                },
+                "get_context_remaining": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "$ref": "#/$defs/ToolMessage"
+                    }
+                  ]
+                }
+              }
+            },
             "incremental_tools": {
               "type": ["object", "null"],
               "description": "0.163+: wording for incremental tool-catalog notices; values over 512 bytes fall back to the bundled text instead of rejecting the response.",
