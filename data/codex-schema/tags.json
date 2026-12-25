@@ -1,6 +1,6 @@
 {
   "schema": "codex-model-info.schema.json",
-  "latest": "rust-v0.179.0",
+  "latest": "rust-v0.180.0",
   "verified_tags": [
     "rust-v0.148.0",
     "rust-v0.149.0",
@@ -49,7 +49,8 @@
     "rust-v0.177.3",
     "rust-v0.177.4",
     "rust-v0.178.0",
-    "rust-v0.179.0"
+    "rust-v0.179.0",
+    "rust-v0.180.0"
   ],
   "source_files": [
     "codex-rs/protocol/src/openai_models.rs",
