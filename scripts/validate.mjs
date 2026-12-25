@@ -130,6 +130,25 @@ for (const [label, model] of Object.entries(negatives)) {
   else ok(`negative case rejected: ${label}`);
 }
 
+// Positive cases: values the client tolerates must pass, or the Worker would block a catalog the
+// client accepts. deserialize_optional_rfc3339_timestamp turns anything unparsable into None.
+const withRetirementAt = (retirement_at) => ({
+  ...sample,
+  upgrade: { model: "x", migration_markdown: "x", retirement_at },
+});
+const positives = {
+  "RFC 3339 upgrade.retirement_at": withRetirementAt("2026-12-31T00:00:00Z"),
+  "null upgrade.retirement_at": withRetirementAt(null),
+  "unparsable upgrade.retirement_at": withRetirementAt("soon"),
+  "numeric upgrade.retirement_at": withRetirementAt(1798675200),
+  "object upgrade.retirement_at": withRetirementAt({ at: "soon" }),
+};
+for (const [label, model] of Object.entries(positives)) {
+  const result = validator.validate({ models: [model] });
+  if (result.valid) ok(`positive case accepted: ${label}`);
+  else fail(`positive case rejected: ${label}`);
+}
+
 // ── data/codex-features ──────────────────────────────────────────────────────
 const featuresDir = join(root, "data", "codex-features");
 const ftags = readJson(join(featuresDir, "tags.json"));

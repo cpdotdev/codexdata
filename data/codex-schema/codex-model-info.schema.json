@@ -75,8 +75,7 @@
           "type": "string"
         },
         "retirement_at": {
-          "type": ["string", "null"],
-          "description": "RFC 3339 timestamp; the client rejects strings it cannot parse as such."
+          "description": "RFC 3339 timestamp (string). Any JSON value is accepted: the client silently treats null, non-strings and strings that are not valid RFC 3339 as absent, so this key never rejects the response."
         }
       }
     },
