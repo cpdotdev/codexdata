@@ -1,0 +1,10 @@
+{
+  "key": "mcp_direct_call_mixed_output",
+  "i18n": {
+    "zh": {
+      "title": "MCP 直接调用混合输出",
+      "summary": "直接调用 MCP 工具时，在结构化 JSON 之外同时保留内容块。",
+      "note": "关闭时优先采用结构化结果。"
+    }
+  }
+}
