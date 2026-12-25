@@ -110,6 +110,14 @@
         "use_history_notes_extension": {
           "type": "boolean"
         },
+        "history_notes_tools_in_code_mode": {
+          "type": "boolean",
+          "description": "0.180+: expose hosted history and notes tools only inside Code Mode. Defaults to false. Not nullable. Older clients ignore the key."
+        },
+        "history_notes_api_version": {
+          "$ref": "#/$defs/NullableString",
+          "description": "0.180+: harness_v1 is known; other strings keep the original hosted history and notes contract, as does omission. Older clients ignore the key."
+        },
         "reminder_threshold_tokens": {
           "type": "integer"
         },
@@ -358,6 +366,27 @@
         },
         "persistent_instructions": {
           "$ref": "#/$defs/NullableString"
+        },
+        "persistent_cost_budget": {
+          "description": "0.180+: advisory cost units for a root Persistent turn, in place of a deadline. The four prices are required when the object is present. Older clients ignore the key.",
+          "type": ["object", "null"],
+          "required": [
+            "initial_budget",
+            "cost_per_second",
+            "cost_per_prefill_token",
+            "cost_per_decode_token"
+          ],
+          "properties": {
+            "initial_budget": { "type": "number" },
+            "cost_per_second": { "type": "number" },
+            "cost_per_prefill_token": { "type": "number" },
+            "cost_per_decode_token": { "type": "number" },
+            "refresh_interval_seconds": {
+              "type": ["integer", "null"],
+              "minimum": 0,
+              "maximum": 4294967295
+            }
+          }
         },
         "tools": {
           "type": ["object", "null"],

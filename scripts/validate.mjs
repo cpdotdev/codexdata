@@ -83,6 +83,10 @@ const negatives = {
   "empty effort": { ...sample, supported_reasoning_levels: [{ effort: "", description: "x" }] },
   "no prompt": { ...sample, base_instructions: undefined, model_messages: null },
   "access programs without cyber": { ...sample, available_access_programs: {} },
+  "persistent cost budget without prices": {
+    ...sample,
+    model_messages: { ...sample.model_messages, persistent_cost_budget: { initial_budget: 1 } },
+  },
   "null guardian other_tools": { ...sample, guardian: { other_tools: null } },
 };
 for (const [label, model] of Object.entries(negatives)) {
