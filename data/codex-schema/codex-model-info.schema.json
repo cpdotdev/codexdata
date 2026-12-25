@@ -636,6 +636,14 @@
                 },
                 "namespace_instructions_cleared": {
                   "$ref": "#/$defs/NullableString"
+                },
+                "exec_tools_update_hint": {
+                  "$ref": "#/$defs/NullableString",
+                  "description": "0.169+: hint before changed Code Mode tool definitions and namespace instructions. Older clients ignore the key."
+                },
+                "exec_tools_removed_definitions_header": {
+                  "$ref": "#/$defs/NullableString",
+                  "description": "0.169+: header before removed Code Mode tool and namespace-instruction identities. Older clients ignore the key."
                 }
               }
             },
@@ -969,7 +977,39 @@
             },
             "unless_trusted": {
               "$ref": "#/$defs/NullableString"
+            },
+            "request_permissions": {
+              "$ref": "#/$defs/NullableString",
+              "description": "0.166+: heading for the request_permissions tool instructions. Also accepted as request_permissions_tool, but never both. Older clients ignore the key."
+            },
+            "request_permissions_tool": {
+              "$ref": "#/$defs/NullableString",
+              "description": "0.166+: serde alias of request_permissions. Older clients ignore the key."
+            },
+            "auto_review_suffix": {
+              "$ref": "#/$defs/NullableString",
+              "description": "0.166+: introduction to the automatic escalation review policy. Older clients ignore the key."
+            },
+            "granular": {
+              "type": ["object", "null"],
+              "description": "0.166+: templates for granular approval facts; empty, invalid or oversized templates fall back to the bundled text instead of rejecting the response. Older clients ignore the key.",
+              "properties": {
+                "intro": {
+                  "$ref": "#/$defs/NullableString"
+                },
+                "prompted_categories": {
+                  "$ref": "#/$defs/NullableString"
+                },
+                "rejected_categories": {
+                  "$ref": "#/$defs/NullableString"
+                }
+              }
             }
+          },
+          "not": {
+            "type": "object",
+            "required": ["request_permissions", "request_permissions_tool"],
+            "description": "0.166+: both spellings decode into one field, so sending both (even as null) fails with serde's `duplicate field` error."
           }
         },
         "collaboration_modes": {
@@ -1024,6 +1064,30 @@
             },
             "read_only": {
               "$ref": "#/$defs/NullableString"
+            },
+            "approved_prefixes": {
+              "$ref": "#/$defs/NullableString",
+              "description": "0.164+: approved-prefix section, supports {{ approved_prefixes }}; an empty string suppresses it. Older clients ignore the key."
+            },
+            "approved_command_prefix_saved": {
+              "$ref": "#/$defs/NullableString",
+              "description": "0.166+: heading for the saved-command-prefix notification; invalid text falls back to the bundled heading instead of rejecting the response. Older clients ignore the key."
+            },
+            "writable_root": {
+              "$ref": "#/$defs/NullableString",
+              "description": "0.165+: sentence for a single writable root with one {{ roots }} placeholder; invalid or oversized templates fall back to the bundled sentence instead of rejecting the response. Older clients ignore the key."
+            },
+            "writable_roots": {
+              "$ref": "#/$defs/NullableString",
+              "description": "0.165+: like writable_root, for several writable roots. Older clients ignore the key."
+            },
+            "omitted_paths": {
+              "$ref": "#/$defs/NullableString",
+              "description": "0.166+: lead-in before the bundled omitted-paths warning; invalid or oversized text is dropped instead of rejecting the response. Older clients ignore the key."
+            },
+            "denied_reads": {
+              "$ref": "#/$defs/NullableString",
+              "description": "0.166+: denied-reads presentation with one {{ denied_reads }} placeholder; invalid or oversized templates fall back to the bundled text instead of rejecting the response. Older clients ignore the key."
             }
           }
         },
