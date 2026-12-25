@@ -257,7 +257,7 @@
     "rust-v0.153.1: lib.rs byte-identical to rust-v0.153.4; only the 0.153.4 snapshot is kept (see snapshot_aliases).",
     "legacy.rs is byte-identical across all verified tags and is kept once at sources/legacy.rs; it maps legacy config keys (e.g. `telepathy`, `connectors`) to canonical flags.",
     "history.first_seen is bounded by the earliest verified tag (rust-v0.148.0): a flag listed as first seen there may well predate it.",
-    "default_enabled is null when the source default is platform-conditional; the raw Rust expression is then in default_expr (currently only `cfg!(windows)`, for secret_auth_storage).",
+    "default_enabled is null when the source default depends on the platform or build; the Rust expression, collapsed to one line, is then in default_expr (e.g. `cfg!(windows)` for secret_auth_storage; a `match` on a build-time variable for statsig_gates since rust-v0.180.0).",
     "Tags after rust-v0.153.4 are vendored by scripts/sync-codex-tags.mjs, which also aliases patch tags whose lib.rs is byte-identical to the previous snapshot.",
     "rust-v0.154.0 introduced the first key with a dot (guardianv2.thread_context, removed again in rust-v0.158.0); keys are matched as [a-z0-9_.]."
   ],

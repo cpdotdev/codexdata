@@ -70,6 +70,16 @@ function parseEnumDocs(text) {
   return docs;
 }
 
+/** Read `default_enabled`: a literal or one-line expression such as `cfg!(windows)`, or a rustfmt
+ *  multi-line `match ... { ... }` whose closing brace sits at field indentation (whitespace is
+ *  collapsed to one line). Returns null for any other shape. */
+function defaultExpr(block) {
+  const inline = block.match(/^ {8}default_enabled: (true|false|[a-z_!()"= ]+),$/m);
+  if (inline) return inline[1];
+  const match = block.match(/^ {8}default_enabled: (match [^\n]+ \{\n(?: {12}[^\n]*\n)+ {8}\}),$/m);
+  return match ? match[1].replace(/\s+/g, " ") : null;
+}
+
 /** Parse the `pub const FEATURES: &[FeatureSpec] = &[ ... ];` table. */
 function parseFeaturesTable(text, docs) {
   const start = text.indexOf("pub const FEATURES: &[FeatureSpec] = &[");
@@ -87,7 +97,7 @@ function parseFeaturesTable(text, docs) {
     const context = block.trim().split("\n")[0];
     const id = block.match(/id: Feature::([A-Za-z0-9]+),/);
     const key = block.match(/key: "([a-z0-9_.]+)",/);
-    const def = block.match(/default_enabled: (true|false|[a-z_!()"= ]+),/);
+    const def = defaultExpr(block);
     if (!id || !key || !def) throw new Error(`FeatureSpec block is missing fields: ${context}`);
     if (!docs.has(id[1]))
       throw new Error(`FEATURES references variant ${id[1]}, which does not exist in the enum`);
@@ -146,11 +156,11 @@ function parseFeaturesTable(text, docs) {
       key: key[1],
       variant: id[1],
       stage,
-      default_enabled: def[1] === "true" ? true : def[1] === "false" ? false : null,
+      default_enabled: def === "true" ? true : def === "false" ? false : null,
       doc: docs.get(id[1]),
       experimental,
     };
-    if (flag.default_enabled === null) flag.default_expr = def[1];
+    if (flag.default_enabled === null) flag.default_expr = def;
     if (stageCondition) {
       flag.stage_condition = stageCondition;
       flag.stage_fallback = stageFallback;
