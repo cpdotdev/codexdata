@@ -83,6 +83,10 @@ const withTurnBudget = (budget) => ({
   ...sample,
   model_messages: { ...sample.model_messages, persistent_turn_budget: budget },
 });
+const withMessages = (messages) => ({
+  ...sample,
+  model_messages: { ...sample.model_messages, ...messages },
+});
 const negatives = {
   "shell_type typo": { ...sample, shell_type: "shell" },
   "empty effort": { ...sample, supported_reasoning_levels: [{ effort: "", description: "x" }] },
@@ -105,6 +109,19 @@ const negatives = {
   "persistent turn budget without budget_seconds": withTurnBudget({
     ...turnBudget,
     budget_seconds: undefined,
+  }),
+  "plugins as a string": withMessages({ plugins: "x" }),
+  "numeric plugins.generic.intro": withMessages({ plugins: { generic: { intro: 1 } } }),
+  "numeric plugins.selected.apps": withMessages({ plugins: { selected: { apps: 1 } } }),
+  "numeric plugins.recommendations.intro": withMessages({
+    plugins: { recommendations: { intro: 1 } },
+  }),
+  "tools.history.list_items as a string": withMessages({ tools: { history: { list_items: "x" } } }),
+  "numeric tools.notes.namespace_description": withMessages({
+    tools: { notes: { namespace_description: 1 } },
+  }),
+  "tools.context_management.new_context as a string": withMessages({
+    tools: { context_management: { new_context: "x" } },
   }),
 };
 for (const [label, model] of Object.entries(negatives)) {
