@@ -1,17 +1,17 @@
 #!/usr/bin/env node
 // Draft the zh annotations of the open Codex tag sync pull request on this machine, check them and
-// push them to its branch. The Codex tag sync workflow does not draft (no model key is stored in
-// GitHub); a maintainer runs this after it opens or updates the pull request:
+// push them to its branch. The Codex tag sync workflow drafts with DeepSeek itself; a maintainer runs
+// this when that draft failed or needs a redo with another model:
 //   1. find the open pull request from bot/codex-tags-sync (or take --ref, for a local test);
 //   2. check its head out in a temporary worktree and install dependencies;
-//   3. run scripts/draft-annotations.mjs --since <main's latest tag> (local kimi or agy);
+//   3. run scripts/draft-annotations.mjs --since <main's latest tag> (local kimi or agy, or deepseek);
 //   4. format, regenerate public/v1 and run `pnpm check`;
 //   5. commit, push to the branch (a plain push: it fails if the branch moved meanwhile) and
 //      comment the draft list on the pull request.
 // The push makes the branch hand-edited, so later sync runs do not overwrite it. A human still
 // reviews every draft against its rustdoc before merging (CONTRIBUTING.md, honesty rules).
 //
-// Usage: node scripts/draft-sync-pr.mjs [--cli kimi,agy] [--ref <git ref>] [--no-push] [--keep]
+// Usage: node scripts/draft-sync-pr.mjs [--cli deepseek,kimi,agy] [--ref <git ref>] [--no-push] [--keep]
 //   --cli      passed to draft-annotations.mjs
 //   --ref      draft on this ref instead of the pull request head (implies --no-push)
 //   --no-push  stop after the local commit; the worktree is kept for inspection

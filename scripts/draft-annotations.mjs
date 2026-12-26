@@ -1,7 +1,7 @@
 #!/usr/bin/env node
-// Draft zh feature-flag annotations with a local model CLI (kimi or agy) on a maintainer machine.
-// CI does not draft: no model key is stored in GitHub. scripts/draft-sync-pr.mjs runs this on the
-// tag sync pull request's branch. Two kinds of work:
+// Draft zh feature-flag annotations with a model: the DeepSeek API, or a local CLI (kimi or agy).
+// The Codex tag sync workflow runs this with deepseek; scripts/draft-sync-pr.mjs runs it on the
+// sync pull request's branch from a maintainer machine. Two kinds of work:
 //   1. flags at the latest tag that have no zh annotation → a new annotations/<key>.json;
 //   2. with --since <tag>: flags whose stage changed after that tag and that already have a zh
 //      annotation → the model revisits the zh block and keeps it unless it is now wrong (for
@@ -12,16 +12,17 @@
 // unconfirmed. Every written file passes annotations.schema.json; a human reviews the drafts in the
 // sync pull request before they are published.
 //
-// Usage: node scripts/draft-annotations.mjs [--since rust-vX.Y.Z] [--cli kimi,agy] [--report <file>] [--dry-run]
+// Usage: node scripts/draft-annotations.mjs [--since rust-vX.Y.Z] [--cli deepseek,kimi,agy] [--report <file>] [--dry-run]
 //   --since    also revisit annotations of flags whose stage changed after this tag
-//   --cli      CLIs to try in order until one returns a valid answer (default kimi,agy; also
-//              CODEXDATA_DRAFT_CLI). Each runs in an empty temporary directory with no tools needed.
+//   --cli      models to try in order until one returns a valid answer (default kimi,agy; also
+//              CODEXDATA_DRAFT_CLI). deepseek calls the API with DEEPSEEK_API_KEY (DEEPSEEK_MODEL,
+//              default deepseek-v4-pro; DEEPSEEK_BASE_URL). The others are CLIs; each runs in an empty temporary directory with no tools needed.
 //              Binaries: KIMI_BIN (default kimi on PATH, then ~/.kimi-code/bin/kimi), AGY_BIN
 //              (default agy). Models: KIMI_MODEL (default kimi-code/kimi-for-coding), AGY_MODEL
 //              (default gemini-4-argon-high).
 //   --report   write a Markdown list of the drafted files (for the pull request body)
 //   --dry-run  print the prompt instead of calling a CLI
-// Exit codes: 0 = drafted or nothing to do; 1 = failure (no CLI gave a valid answer).
+// Exit codes: 0 = drafted or nothing to do; 1 = failure (no model gave a valid answer).
 
 import { spawnSync } from "node:child_process";
 import { existsSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
@@ -36,6 +37,9 @@ const annotationsDir = join(featuresDir, "annotations");
 
 // Fifteen minutes per CLI: a draft of a dozen flags takes one to three.
 const CLI_TIMEOUT_MS = 15 * 60 * 1000;
+// Per API request. Two attempts fit in the workflow step's ten minutes.
+const API_TIMEOUT_MS = 4 * 60 * 1000;
+const API_ATTEMPTS = 2;
 // Style examples: one per kind of entry (product name, acronym left unconfirmed, requirements-only
 // gate, removed compatibility flag, deprecated no-op, platform-conditional default) plus two that
 // show the zh terms for Code Mode and subagents.
@@ -201,7 +205,69 @@ const parseReply = (text) => {
 const onPath = (name) =>
   (process.env.PATH ?? "").split(delimiter).some((dir) => dir && existsSync(join(dir, name)));
 
+/** One DeepSeek chat completion in JSON mode (https://api-docs.deepseek.com/guides/json_mode). */
+async function askDeepSeek(model, text) {
+  const key = process.env.DEEPSEEK_API_KEY;
+  if (!key) throw new Error("DEEPSEEK_API_KEY is not set");
+  const base = (process.env.DEEPSEEK_BASE_URL || "https://api.deepseek.com").replace(/\/+$/, "");
+  for (let attempt = 1; ; attempt += 1) {
+    let retry = true;
+    try {
+      const response = await fetch(`${base}/chat/completions`, {
+        method: "POST",
+        headers: { authorization: `Bearer ${key}`, "content-type": "application/json" },
+        body: JSON.stringify({
+          model,
+          messages: [{ role: "user", content: text }],
+          response_format: { type: "json_object" },
+          max_tokens: 32768,
+        }),
+        signal: AbortSignal.timeout(API_TIMEOUT_MS),
+      });
+      if (!response.ok) {
+        // A bad key, an empty balance or a malformed request does not get better on a retry.
+        retry = response.status === 429 || response.status >= 500;
+        throw new Error(`HTTP ${response.status}: ${(await response.text()).slice(0, 300)}`);
+      }
+      // JSON mode can return blank content; parseReply rejects it and the request is repeated.
+      return parseReply((await response.json()).choices?.[0]?.message?.content ?? "");
+    } catch (error) {
+      if (!retry || attempt === API_ATTEMPTS) throw error;
+      console.error(`deepseek: attempt ${attempt} failed: ${error.message}; retrying`);
+      await new Promise((resolve) => setTimeout(resolve, 3000));
+    }
+  }
+}
+
+function askCli(cli, text) {
+  // An empty working directory: an agent CLI that ignores "no tools" finds nothing to change.
+  const cwd = mkdtempSync(join(tmpdir(), "codexdata-draft-"));
+  try {
+    const run = spawnSync(cli.bin(), cli.args(cli.model, text), {
+      cwd,
+      encoding: "utf8",
+      stdio: ["ignore", "pipe", "pipe"],
+      timeout: CLI_TIMEOUT_MS,
+      maxBuffer: 64 * 1024 * 1024,
+    });
+    try {
+      if (run.error) throw run.error;
+      if (run.status !== 0) throw new Error(`exit ${run.status}`);
+      return cli.answer(run.stdout);
+    } catch (error) {
+      const tail = (run.stderr ?? "").trim().split("\n").slice(-5).join("\n");
+      throw new Error(`${error.message}${tail ? `\n${tail}` : ""}`);
+    }
+  } finally {
+    rmSync(cwd, { recursive: true, force: true });
+  }
+}
+
 const CLIS = {
+  deepseek: {
+    model: process.env.DEEPSEEK_MODEL || "deepseek-v4-pro",
+    ask: askDeepSeek,
+  },
   kimi: {
     model: process.env.KIMI_MODEL ?? "kimi-code/kimi-for-coding",
     bin: () =>
@@ -251,44 +317,29 @@ let draftedBy;
 for (const name of cliOrder) {
   const cli = CLIS[name];
   if (!cli) {
-    console.error(`unknown CLI ${name} (known: ${Object.keys(CLIS).join(", ")})`);
+    console.error(`unknown model ${name} (known: ${Object.keys(CLIS).join(", ")})`);
     process.exit(1);
   }
-  // An empty working directory: an agent CLI that ignores "no tools" finds nothing to change.
-  const cwd = mkdtempSync(join(tmpdir(), "codexdata-draft-"));
   const started = Date.now();
+  const seconds = () => Math.round((Date.now() - started) / 1000);
   console.log(
     `drafting ${missing.length} new + ${revisit.length} revisited with ${name} (${cli.model})`,
   );
-  const run = spawnSync(cli.bin(), cli.args(cli.model, prompt), {
-    cwd,
-    encoding: "utf8",
-    stdio: ["ignore", "pipe", "pipe"],
-    timeout: CLI_TIMEOUT_MS,
-    maxBuffer: 64 * 1024 * 1024,
-  });
-  rmSync(cwd, { recursive: true, force: true });
-  const seconds = Math.round((Date.now() - started) / 1000);
   try {
-    if (run.error) throw run.error;
-    if (run.status !== 0) throw new Error(`exit ${run.status}`);
-    const answer = cli.answer(run.stdout);
+    const answer = cli.ask ? await cli.ask(cli.model, prompt) : askCli(cli, prompt);
     const verdict = outputValidator.validate(answer);
     if (!verdict.valid)
       throw new Error(`reply fails the output schema: ${verdict.errors.at(-1)?.error}`);
     drafted = answer.annotations;
     draftedBy = `${name} (${cli.model})`;
-    console.log(`${name}: answered in ${seconds} s`);
+    console.log(`${name}: answered in ${seconds()} s`);
     break;
   } catch (error) {
-    const tail = (run.stderr ?? "").trim().split("\n").slice(-5).join("\n");
-    console.error(
-      `${name}: no valid answer after ${seconds} s: ${error.message}${tail ? `\n${tail}` : ""}`,
-    );
+    console.error(`${name}: no valid answer after ${seconds()} s: ${error.message}`);
   }
 }
 if (!drafted) {
-  console.error(`no CLI gave a valid answer (tried ${cliOrder.join(", ")})`);
+  console.error(`no model gave a valid answer (tried ${cliOrder.join(", ")})`);
   process.exit(1);
 }
 
