@@ -75,8 +75,8 @@ for (const tag of tags.verified_tags) {
   }
 }
 
-// Negative cases: a misspelling in any closed enum must be rejected (otherwise the schema degrades
-// into an existence check).
+// Negative cases: a misspelling in any closed enum, a wrong JSON type or a duplicated alias must be
+// rejected (otherwise the schema degrades into an existence check).
 const sample = readJson(join(schemaDir, "sources", latestSchemaSnapshot, "models.json")).models[0];
 const turnBudget = { instructions: "x", deadline_template: "x", budget_seconds: 3600 };
 const withTurnBudget = (budget) => ({
@@ -123,6 +123,36 @@ const negatives = {
   "tools.context_management.new_context as a string": withMessages({
     tools: { context_management: { new_context: "x" } },
   }),
+  "numeric permissions.approved_prefixes": withMessages({ permissions: { approved_prefixes: 1 } }),
+  "numeric permissions.writable_root": withMessages({ permissions: { writable_root: 1 } }),
+  "numeric permissions.writable_roots": withMessages({ permissions: { writable_roots: 1 } }),
+  "numeric permissions.approved_command_prefix_saved": withMessages({
+    permissions: { approved_command_prefix_saved: 1 },
+  }),
+  "numeric permissions.omitted_paths": withMessages({ permissions: { omitted_paths: 1 } }),
+  "numeric permissions.denied_reads": withMessages({ permissions: { denied_reads: 1 } }),
+  "numeric approvals.request_permissions": withMessages({ approvals: { request_permissions: 1 } }),
+  "numeric approvals.request_permissions_tool": withMessages({
+    approvals: { request_permissions_tool: 1 },
+  }),
+  "numeric approvals.auto_review_suffix": withMessages({ approvals: { auto_review_suffix: 1 } }),
+  "approvals.request_permissions under both spellings": withMessages({
+    approvals: { request_permissions: "x", request_permissions_tool: null },
+  }),
+  "approvals.granular as a string": withMessages({ approvals: { granular: "x" } }),
+  "numeric approvals.granular.intro": withMessages({ approvals: { granular: { intro: 1 } } }),
+  "numeric approvals.granular.prompted_categories": withMessages({
+    approvals: { granular: { prompted_categories: 1 } },
+  }),
+  "numeric approvals.granular.rejected_categories": withMessages({
+    approvals: { granular: { rejected_categories: 1 } },
+  }),
+  "numeric tools.incremental_tools.exec_tools_update_hint": withMessages({
+    tools: { incremental_tools: { exec_tools_update_hint: 1 } },
+  }),
+  "numeric tools.incremental_tools.exec_tools_removed_definitions_header": withMessages({
+    tools: { incremental_tools: { exec_tools_removed_definitions_header: 1 } },
+  }),
 };
 for (const [label, model] of Object.entries(negatives)) {
   const result = validator.validate({ models: [JSON.parse(JSON.stringify(model))] });
@@ -142,6 +172,12 @@ const positives = {
   "unparsable upgrade.retirement_at": withRetirementAt("soon"),
   "numeric upgrade.retirement_at": withRetirementAt(1798675200),
   "object upgrade.retirement_at": withRetirementAt({ at: "soon" }),
+  // The duplicated-alias rule must not reject either spelling on its own.
+  "null approvals": withMessages({ approvals: null }),
+  "approvals.request_permissions": withMessages({ approvals: { request_permissions: "x" } }),
+  "approvals.request_permissions_tool alias": withMessages({
+    approvals: { request_permissions_tool: "x", auto_review_suffix: null, granular: {} },
+  }),
 };
 for (const [label, model] of Object.entries(positives)) {
   const result = validator.validate({ models: [model] });
