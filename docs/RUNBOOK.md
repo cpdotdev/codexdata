@@ -291,7 +291,7 @@ It pushes `bot/codex-tags-sync`, opens or updates one pull request with the summ
 CI on the branch. It also drafts step 3 with the DeepSeek API (`scripts/draft-annotations.mjs --cli
 deepseek`): the missing zh annotations, and a second look at flags whose stage changed. The drafts
 are listed in the pull request. This needs the repository secret `DEEPSEEK_API_KEY`; the repository
-variable `DEEPSEEK_MODEL` overrides the default `deepseek-v4-pro`. Without the key, or when the API
+variable `DEEPSEEK_MODEL` overrides the default `deepseek-flash`. Without the key, or when the API
 fails, the pull request opens without drafts and says so.
 
 To draft or redo them on a maintainer machine, run `pnpm draft:sync-pr`

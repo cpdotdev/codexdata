@@ -101,7 +101,7 @@ test("deepseek drafts an annotation in JSON mode", async () => {
   const [request] = result.requests;
   assert.equal(request.url, "/chat/completions");
   assert.equal(request.auth, `Bearer ${KEY}`);
-  assert.equal(request.body.model, "deepseek-v4-pro");
+  assert.equal(request.body.model, "deepseek-flash");
   assert.deepEqual(request.body.response_format, { type: "json_object" });
   assert.match(request.body.messages[0].content, /demo_flag/);
 });

@@ -16,7 +16,7 @@
 //   --since    also revisit annotations of flags whose stage changed after this tag
 //   --cli      models to try in order until one returns a valid answer (default kimi,agy; also
 //              CODEXDATA_DRAFT_CLI). deepseek calls the API with DEEPSEEK_API_KEY (DEEPSEEK_MODEL,
-//              default deepseek-v4-pro; DEEPSEEK_BASE_URL). The others are CLIs; each runs in an empty temporary directory with no tools needed.
+//              default deepseek-flash; DEEPSEEK_BASE_URL). The others are CLIs; each runs in an empty temporary directory with no tools needed.
 //              Binaries: KIMI_BIN (default kimi on PATH, then ~/.kimi-code/bin/kimi), AGY_BIN
 //              (default agy). Models: KIMI_MODEL (default kimi-code/kimi-for-coding), AGY_MODEL
 //              (default gemini-4-argon-high).
@@ -132,13 +132,16 @@ Each annotation has:
 Honesty rules (this is the review bar):
 - Use only the facts in the request: the rustdoc, OpenAI's own menu copy and the stage history. Do
   not add behavior, motivation or product context that these facts do not state.
-- If a term or acronym is not explained by the facts, say in note that its meaning is unconfirmed.
+- If an acronym or code name specific to Codex or OpenAI is not explained by the facts, say in note
+  that its meaning is unconfirmed. Common software terms (MCP, TUI, API, JSON, token, blob, stdin,
+  daemon, harness) and names of public products are not unexplained: never write such a note for them.
 - These annotations are community commentary, not OpenAI documentation. Write plain, neutral
   technical Chinese like the examples.
 
 For a flag in "revisit", an existing zh block is given. Keep it (changed = false) unless it is now
 wrong or misleading given the current stage and rustdoc; then return a corrected block
-(changed = true). A move to stable alone does not make a block wrong; keep the existing note. For a flag in "draft", always return a block (changed = true).`;
+(changed = true). Do not reword or retranslate a block that is still correct. A move to stable alone
+does not make a block wrong; keep the existing note. For a flag in "draft", always return a block (changed = true).`;
 
 const examples = EXAMPLE_KEYS.filter((key) => annotations.get(key)?.i18n?.zh).map((key) => {
   const flag = latestFlags.find((f) => f.key === key) ?? null;
@@ -265,7 +268,7 @@ function askCli(cli, text) {
 
 const CLIS = {
   deepseek: {
-    model: process.env.DEEPSEEK_MODEL || "deepseek-v4-pro",
+    model: process.env.DEEPSEEK_MODEL || "deepseek-flash",
     ask: askDeepSeek,
   },
   kimi: {
