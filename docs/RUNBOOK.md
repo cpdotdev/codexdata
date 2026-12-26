@@ -288,12 +288,17 @@ Markdown summary (`--summary <file>` saves it; `--check` only lists the missing 
 
 The `Codex tag sync` workflow (`.github/workflows/codex-tags-sync.yml`) runs this every 6 hours.
 It pushes `bot/codex-tags-sync`, opens or updates one pull request with the summary, and dispatches
-CI on the branch. CI does not draft step 3; no model key is stored in GitHub. On a maintainer
-machine with the kimi CLI (or agy) signed in, run `pnpm draft:sync-pr`
+CI on the branch. It also drafts step 3 with the DeepSeek API (`scripts/draft-annotations.mjs --cli
+deepseek`): the missing zh annotations, and a second look at flags whose stage changed. The drafts
+are listed in the pull request. This needs the repository secret `DEEPSEEK_API_KEY`; the repository
+variable `DEEPSEEK_MODEL` overrides the default `deepseek-flash`. Without the key, or when the API
+fails, the pull request opens without drafts and says so.
+
+To draft or redo them on a maintainer machine, run `pnpm draft:sync-pr`
 (`scripts/draft-sync-pr.mjs`): it checks the pull request head out in a temporary worktree, drafts
-the missing zh annotations and revisits flags whose stage changed (`scripts/draft-annotations.mjs`,
-`--cli kimi,agy` by default, each tried in turn), runs `pnpm check`, pushes the commit to the
-branch and comments the drafts on the pull request. `--no-push` stops after the local commit.
+with `--cli kimi,agy` by default, each tried in turn (`--cli deepseek` uses `DEEPSEEK_API_KEY` from
+your environment), runs `pnpm check`, pushes the commit to the branch and comments the drafts on the
+pull request. `--no-push` stops after the local commit.
 Review the drafts and do the schema half of step 4 on that branch, then merge and deploy. The
 workflow does not overwrite a branch that has hand edits (a local draft push makes it one); it
 comments on the pull request when a newer tag arrives. A sync failure opens an `ops` issue. The workflow can open pull
