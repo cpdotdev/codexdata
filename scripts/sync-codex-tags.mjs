@@ -28,6 +28,7 @@ import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { flagChangeRows } from "./flag-changes.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const featuresDir = join(root, "data", "codex-features");
@@ -264,20 +265,7 @@ if (featureTags.length > 0) {
   lines.push(`### Feature flags (${previousFeatureLatest} → ${ftags.latest})`, "");
   let prev = previousFeatureLatest;
   for (const tag of featureTags) {
-    const before = flagsAt(prev);
-    const after = flagsAt(tag);
-    const rows = [];
-    for (const [key, flag] of after) {
-      const old = before.get(key);
-      if (!old)
-        rows.push(
-          `- added \`${key}\` (${flag.stage}, default ${flag.default_enabled ?? flag.default_expr})`,
-        );
-      else if (old.stage !== flag.stage) rows.push(`- \`${key}\`: ${old.stage} → ${flag.stage}`);
-      else if (old.default_enabled !== flag.default_enabled)
-        rows.push(`- \`${key}\`: default ${old.default_enabled} → ${flag.default_enabled}`);
-    }
-    for (const key of before.keys()) if (!after.has(key)) rows.push(`- delisted \`${key}\``);
+    const rows = flagChangeRows(flagsAt(prev), flagsAt(tag));
     const how =
       tag in ftags.snapshot_aliases ? ` (lib.rs identical to ${ftags.snapshot_aliases[tag]})` : "";
     lines.push(`**${tag}**${how}${rows.length === 0 ? ": no flag changes" : ""}`, ...rows, "");
