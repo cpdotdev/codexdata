@@ -3,7 +3,7 @@
   "i18n": {
     "zh": {
       "title": "托管 worktree",
-      "summary": "启用托管的 worktree 创建和感知仓库的会话。"
+      "summary": "此开关已移除，仅保留兼容；托管的 worktree 和感知仓库的会话始终可用。"
     }
   }
 }
