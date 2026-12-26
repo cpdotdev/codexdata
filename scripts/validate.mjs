@@ -78,6 +78,11 @@ for (const tag of tags.verified_tags) {
 // Negative cases: a misspelling in any closed enum must be rejected (otherwise the schema degrades
 // into an existence check).
 const sample = readJson(join(schemaDir, "sources", latestSchemaSnapshot, "models.json")).models[0];
+const turnBudget = { instructions: "x", deadline_template: "x", budget_seconds: 3600 };
+const withTurnBudget = (budget) => ({
+  ...sample,
+  model_messages: { ...sample.model_messages, persistent_turn_budget: budget },
+});
 const negatives = {
   "shell_type typo": { ...sample, shell_type: "shell" },
   "empty effort": { ...sample, supported_reasoning_levels: [{ effort: "", description: "x" }] },
@@ -88,6 +93,19 @@ const negatives = {
     model_messages: { ...sample.model_messages, persistent_cost_budget: { initial_budget: 1 } },
   },
   "null guardian other_tools": { ...sample, guardian: { other_tools: null } },
+  "skill_catalog_layout typo": { ...sample, skill_catalog_layout: "description" },
+  "persistent turn budget without instructions": withTurnBudget({
+    ...turnBudget,
+    instructions: undefined,
+  }),
+  "persistent turn budget without deadline_template": withTurnBudget({
+    ...turnBudget,
+    deadline_template: undefined,
+  }),
+  "persistent turn budget without budget_seconds": withTurnBudget({
+    ...turnBudget,
+    budget_seconds: undefined,
+  }),
 };
 for (const [label, model] of Object.entries(negatives)) {
   const result = validator.validate({ models: [JSON.parse(JSON.stringify(model))] });

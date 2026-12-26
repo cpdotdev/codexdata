@@ -425,6 +425,54 @@
       "type": "object",
       "description": "Model Messages V2. Every field is optional/nullable; absent sub-messages fall back to the client's built-in templates. `instructions_template` is required only through the top-level prompt rule (see ModelInfo.allOf).",
       "properties": {
+        "async_compaction": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "description": "0.179+: optional framing for the conversation retained after async compaction. Both strings must be nonblank and at most 512 UTF-8 bytes each to take effect; other strings do not reject the response. Older clients ignore the key.",
+          "properties": {
+            "before_suffix": {
+              "$ref": "#/$defs/NullableString"
+            },
+            "after_suffix": {
+              "$ref": "#/$defs/NullableString"
+            }
+          }
+        },
+        "persistent_turn_budget": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "description": "0.177+: time budget for each root Persistent turn. instructions, deadline_template and budget_seconds are required when the object is present; a missing, null or zero refresh_interval_seconds keeps the deadline fixed. Older clients ignore the key.",
+          "required": [
+            "instructions",
+            "deadline_template",
+            "budget_seconds"
+          ],
+          "properties": {
+            "instructions": {
+              "type": "string"
+            },
+            "deadline_template": {
+              "type": "string"
+            },
+            "budget_seconds": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4294967295
+            },
+            "refresh_interval_seconds": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 4294967295
+            }
+          }
+        },
         "apps": {
           "type": [
             "object",
@@ -500,6 +548,14 @@
                 },
                 "removed_namespaces_header": {
                   "$ref": "#/$defs/NullableString"
+                },
+                "deferred_tools_exec_header": {
+                  "$ref": "#/$defs/NullableString",
+                  "description": "0.178+: header for newly deferred tools available in ALL_TOOLS; an empty string suppresses the list. Older clients ignore the key."
+                },
+                "deferred_tools_search_header": {
+                  "$ref": "#/$defs/NullableString",
+                  "description": "0.178+: header for newly deferred tools available only through native tool search; an empty string suppresses the list. Older clients ignore the key."
                 },
                 "namespace_instructions_prefix": {
                   "$ref": "#/$defs/NullableString"
@@ -893,6 +949,15 @@
             "null"
           ],
           "properties": {
+            "deny_threshold_basis_points": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 65535,
+              "description": "0.176+: when set, synchronous reviews deny at or above this probability (documented range 0–10,000 basis points). Values above 10,000 still decode; values outside u16 reject the response. Older clients ignore the key."
+            },
             "policy": {
               "$ref": "#/$defs/NullableString"
             },
@@ -1145,6 +1210,33 @@
             }
           ]
         },
+        "skill_catalog_layout": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "legacy",
+            "descriptions",
+            "descriptions_and_names",
+            null
+          ],
+          "description": "0.178+, closed enum: default skill catalog layout when the client has not explicitly selected one; any other string rejects the whole response. Older clients ignore the key."
+        },
+        "defer_skill_tools": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "0.179+; defers native skill tools on models with tool search or Code Mode. Older clients ignore the key."
+        },
+        "short_skill_tool_descriptions": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "0.179+; uses concise skill tool descriptions independently of catalog layout and exposure. Older clients ignore the key."
+        },
         "base_instructions": {
           "type": "string",
           "description": "Legacy top-level prompt. Promoted into model_messages.instructions_template when that is absent."
@@ -1257,6 +1349,14 @@
         "supports_search_tool": {
           "type": "boolean"
         },
+        "deferred_message_user_tools": {
+          "type": "boolean",
+          "description": "0.176+; opts in to the message_user namespace and tool search for asynchronous messaging. Defaults to false. Not nullable. Older clients ignore the key."
+        },
+        "defer_environment_context": {
+          "type": "boolean",
+          "description": "0.179+; keeps environment IDs in context and exposes details through the environment_info tool. Defaults to false. Not nullable. Older clients ignore the key."
+        },
         "supports_experimental_context": {
           "type": "boolean",
           "description": "0.154+; defaults to false. Not nullable."
@@ -1329,6 +1429,20 @@
             "null"
           ],
           "description": "0.175+; selects structured ALL_TOOLS entries in code mode. Absent/null preserves the runtime feature setting. Older clients ignore the key."
+        },
+        "compress_skill_paths": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "0.176+; abbreviates host skill paths. Absent/null preserves the runtime feature setting. Older clients ignore the key."
+        },
+        "pathless_host_skills": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "0.178+; omits host skill paths when skills.read is available. Absent/null preserves the runtime feature setting. Older clients ignore the key."
         }
       },
       "allOf": [
