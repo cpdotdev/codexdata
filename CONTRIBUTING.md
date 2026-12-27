@@ -113,6 +113,11 @@ Most contributions are data. For a change to `scripts/` or `src/`:
 `pnpm check` takes about 15 seconds. Run it once before pushing; while iterating, run only the
 part for the files you touched.
 
+Code that exists only for an old client version, an old data shape, an old endpoint or a
+migration carries a comment `COMPAT(<kebab-name>): revisit YYYY-MM-DD <reason>`, with the same
+name on every site of one shim. `node scripts/list-compat.mjs` lists the tags and marks the
+overdue ones.
+
 ## Pull requests
 
 - Keep one concern per PR (one language, one product, one tag).

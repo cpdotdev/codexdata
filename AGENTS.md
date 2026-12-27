@@ -24,3 +24,6 @@
   repository. While iterating, run only the check for the files you touched (`pnpm validate`, one
   test file, `pnpm exec prettier --check <files>`). Run `pnpm check` (about 15 seconds) once,
   right before pushing. If a check fails twice for the same reason, stop and report it.
+- Mark code kept only for an old client version, data shape, endpoint or migration with
+  `COMPAT(<kebab-name>): revisit YYYY-MM-DD <reason>` (one name per shim; tag the generator, never
+  JSON). `node scripts/list-compat.mjs` lists the tags; `pnpm validate` rejects a malformed one.
