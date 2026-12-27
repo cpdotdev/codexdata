@@ -19,3 +19,8 @@
   verdict the client acts on.
   The five questions to answer first and the tests not to write: `CONTRIBUTING.md`, "Code changes
   and tests". Delete a test that breaks them; do not update it.
+- Assume other agent sessions share the machine: at most 2 workers in your own scripts, no
+  detached background job, stop what you started, delete build caches you created outside the
+  repository. While iterating, run only the check for the files you touched (`pnpm validate`, one
+  test file, `pnpm exec prettier --check <files>`). Run `pnpm check` (about 15 seconds) once,
+  right before pushing. If a check fails twice for the same reason, stop and report it.

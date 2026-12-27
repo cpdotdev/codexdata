@@ -110,6 +110,9 @@ Most contributions are data. For a change to `scripts/` or `src/`:
 - When you touch a test that breaks these rules, delete it instead of updating it, and say so in
   the pull request.
 
+`pnpm check` takes about 15 seconds. Run it once before pushing; while iterating, run only the
+part for the files you touched.
+
 ## Pull requests
 
 - Keep one concern per PR (one language, one product, one tag).
