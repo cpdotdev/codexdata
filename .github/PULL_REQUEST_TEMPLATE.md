@@ -5,7 +5,10 @@
 ## Evidence
 
 <!-- Annotations / translations: the rustdoc, menu copy or observed behavior each claim rests on.
-     Hook products: the official documentation or the redacted local observation. -->
+     Hook products: the official documentation or the redacted local observation.
+     Code (scripts/, src/): the command you ran and its output. A new test is needed only for the
+     cases in CONTRIBUTING.md "Code changes and tests"; then paste its reverse check (the test
+     failing without the fix). -->
 
 ## Checklist
 

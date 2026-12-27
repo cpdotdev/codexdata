@@ -12,3 +12,10 @@
 - `data/codex-compat/` is maintained by the Codex Pass team. Do not change it unless the task
   explicitly asks for it.
 - UI, theme or docs-page changes: read `DESIGN.md` first.
+- Tests: by default add none, also not for a bug fix; put the command output that proves the
+  change in the pull request. A test with a reverse check (remove the fix, paste the failing test,
+  restore) is required only when the change guards the schema or signature of a published data
+  file, a generator of `public/v1/**`, the catalog sync, a permission boundary, or a compat
+  verdict the client acts on.
+  The five questions to answer first and the tests not to write: `CONTRIBUTING.md`, "Code changes
+  and tests". Delete a test that breaks them; do not update it.
