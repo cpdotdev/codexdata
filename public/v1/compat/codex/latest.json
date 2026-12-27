@@ -2385,6 +2385,17 @@
       "releaseNotesUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.26"
     },
     {
+      "version": "0.181.0-alpha.29",
+      "channel": "alpha",
+      "publishedAt": "2026-12-27T09:53:10Z",
+      "probedAt": "2026-12-27T13:04:29.892Z",
+      "platform": "linux-x64",
+      "configLoad": "ok",
+      "regressions": [],
+      "deprecations": [],
+      "releaseNotesUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.29"
+    },
+    {
       "version": "0.181.0-alpha.5",
       "channel": "alpha",
       "publishedAt": "2026-12-23T04:45:28Z",
