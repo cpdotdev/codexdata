@@ -54,6 +54,8 @@ function signatureHeaders(metadata: CatalogKvMetadata | null): Record<string, st
 }
 
 /// The record's own headers, or null for an entry written before records carried them.
+/// COMPAT(catalog-record-headers): revisit 2027-03-27 entries without their own headers.
+/// Every signed sync and every new publish rewrites the record, so such an entry does not last.
 function recordFields(
   metadata: CatalogKvMetadata | null,
 ): (CatalogHeaderFields & { etag: string }) | null {
@@ -93,8 +95,8 @@ export async function serveCodexModels(env: Env): Promise<Response> {
       headers: { ...catalogHeaders(record), ...signatureHeaders(current.metadata) },
     });
   }
-  // Entry written before records carried their headers: fall back to codex:meta until the next
-  // signed sync or new publish rewrites it.
+  // COMPAT(catalog-record-headers): revisit 2027-03-27 codex:meta fallback for such an entry.
+  // It applies until the next signed sync or new publish rewrites the entry.
   const meta = await readMeta(env);
   if (!meta) return notSynced();
   return jsonResponse(current.value, {

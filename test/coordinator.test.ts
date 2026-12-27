@@ -654,6 +654,7 @@ describe("catalog record", () => {
     expect(served1.headers.get("x-codexdata-client-version")).toBe("0.154.0");
   });
 
+  // COMPAT(catalog-record-headers): revisit 2027-03-27 covers the fallback and goes with it.
   it("falls back to codex:meta for a record written before it carried headers", async () => {
     await seed();
     expect((await leaseAndIngest(catalogBody())).status).toBe(200);
